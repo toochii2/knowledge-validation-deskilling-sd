@@ -1,0 +1,170 @@
+quantity,value
+n_runs,5000
+note,shares of an assumed prior; A-D unless stated
+medians_by_objective.A_weak.value,0.5253466583042692
+medians_by_objective.A_weak.errH,0.02444304918949034
+medians_by_objective.A_weak.errL,0.06981840419756735
+medians_by_objective.A_weak.W_mean_months,0.5434810677642654
+medians_by_objective.A_weak.W_p90_months,1.2695112727919529
+medians_by_objective.A_weak.CaR,0.07564165417778018
+medians_by_objective.A_weak.Q_end,0.7072790017900994
+medians_by_objective.A_weak.unmet_share_of_pool,0.46984319887917736
+medians_by_objective.A_weak.hours_share.review,0.0971287936259175
+medians_by_objective.A_weak.hours_share.triage,0.4244063587302026
+medians_by_objective.A_weak.hours_share.fix,0.030659218689700028
+medians_by_objective.A_weak.hours_share.upd,0.3191482793766495
+medians_by_objective.A_weak.hours_share.pres,0.0
+medians_by_objective.B_strict.value,0.5318283867820144
+medians_by_objective.B_strict.errH,0.012618371131573594
+medians_by_objective.B_strict.errL,0.035599749366686195
+medians_by_objective.B_strict.W_mean_months,0.897061085790628
+medians_by_objective.B_strict.W_p90_months,1.7504869542023587
+medians_by_objective.B_strict.CaR,0.07278481286598609
+medians_by_objective.B_strict.Q_end,0.7456909929903541
+medians_by_objective.B_strict.unmet_share_of_pool,0.9526019643024995
+medians_by_objective.B_strict.hours_share.review,0.6397535886258078
+medians_by_objective.B_strict.hours_share.triage,0.11359800127830041
+medians_by_objective.B_strict.hours_share.fix,0.00898573451090425
+medians_by_objective.B_strict.hours_share.upd,0.20371922670863885
+medians_by_objective.B_strict.hours_share.pres,0.0
+medians_by_objective.C_risk.value,0.5469385034637726
+medians_by_objective.C_risk.errH,0.014615361170481317
+medians_by_objective.C_risk.errL,0.04626441848582205
+medians_by_objective.C_risk.W_mean_months,0.6646219329208598
+medians_by_objective.C_risk.W_p90_months,1.3523755158236805
+medians_by_objective.C_risk.CaR,0.09403540840160729
+medians_by_objective.C_risk.Q_end,0.7405184724109306
+medians_by_objective.C_risk.unmet_share_of_pool,0.7131092453052774
+medians_by_objective.C_risk.hours_share.review,0.5078841120610877
+medians_by_objective.C_risk.hours_share.triage,0.18188122079041044
+medians_by_objective.C_risk.hours_share.fix,0.014079765510592784
+medians_by_objective.C_risk.hours_share.upd,0.24431880355648228
+medians_by_objective.C_risk.hours_share.pres,0.0
+medians_by_objective.D_adaptive.value,0.5718858708414197
+medians_by_objective.D_adaptive.errH,0.012754679928916546
+medians_by_objective.D_adaptive.errL,0.03963630684837049
+medians_by_objective.D_adaptive.W_mean_months,1.3609778469765734
+medians_by_objective.D_adaptive.W_p90_months,3.2339394556089625
+medians_by_objective.D_adaptive.CaR,0.08545981799609159
+medians_by_objective.D_adaptive.Q_end,0.8238508776121296
+medians_by_objective.D_adaptive.unmet_share_of_pool,1.5740957636699993
+medians_by_objective.D_adaptive.hours_share.review,0.29424003254579256
+medians_by_objective.D_adaptive.hours_share.triage,0.17985064453585117
+medians_by_objective.D_adaptive.hours_share.fix,0.013867779665503007
+medians_by_objective.D_adaptive.hours_share.upd,0.4545171409183034
+medians_by_objective.D_adaptive.hours_share.pres,0.0
+medians_by_objective.E_adaptive_expertise.value,0.5682559718549718
+medians_by_objective.E_adaptive_expertise.errH,0.0125143351301015
+medians_by_objective.E_adaptive_expertise.errL,0.03849197473056317
+medians_by_objective.E_adaptive_expertise.W_mean_months,1.4339266285521175
+medians_by_objective.E_adaptive_expertise.W_p90_months,3.3162898162199053
+medians_by_objective.E_adaptive_expertise.CaR,0.07532339164375551
+medians_by_objective.E_adaptive_expertise.Q_end,0.8237333135082545
+medians_by_objective.E_adaptive_expertise.unmet_share_of_pool,1.6622277576873516
+medians_by_objective.E_adaptive_expertise.hours_share.review,0.2744036165956684
+medians_by_objective.E_adaptive_expertise.hours_share.triage,0.16615545751780653
+medians_by_objective.E_adaptive_expertise.hours_share.fix,0.012856023169068061
+medians_by_objective.E_adaptive_expertise.hours_share.upd,0.4410015191045295
+medians_by_objective.E_adaptive_expertise.hours_share.pres,0.04379053334494986
+single_objective_winner_shares.value (higher).A_weak,0.1348
+single_objective_winner_shares.value (higher).B_strict,0.002
+single_objective_winner_shares.value (higher).C_risk,0.0412
+single_objective_winner_shares.value (higher).D_adaptive,0.822
+single_objective_winner_shares.high-risk exposure errH (lower).A_weak,0.0
+single_objective_winner_shares.high-risk exposure errH (lower).B_strict,0.5396
+single_objective_winner_shares.high-risk exposure errH (lower).C_risk,0.033
+single_objective_winner_shares.high-risk exposure errH (lower).D_adaptive,0.4274
+single_objective_winner_shares.low-risk exposure errL (lower).A_weak,0.0
+single_objective_winner_shares.low-risk exposure errL (lower).B_strict,0.6992
+single_objective_winner_shares.low-risk exposure errL (lower).C_risk,0.0076
+single_objective_winner_shares.low-risk exposure errL (lower).D_adaptive,0.2932
+single_objective_winner_shares.mean wait (lower).A_weak,0.8128
+single_objective_winner_shares.mean wait (lower).B_strict,0.0006
+single_objective_winner_shares.mean wait (lower).C_risk,0.1866
+single_objective_winner_shares.mean wait (lower).D_adaptive,0.0
+single_objective_winner_shares.expertise lost CaR (lower).A_weak,0.4174
+single_objective_winner_shares.expertise lost CaR (lower).B_strict,0.2424
+single_objective_winner_shares.expertise lost CaR (lower).C_risk,0.0
+single_objective_winner_shares.expertise lost CaR (lower).D_adaptive,0.3402
+single_objective_winner_shares.correctness at horizon (higher).A_weak,0.0
+single_objective_winner_shares.correctness at horizon (higher).B_strict,0.002
+single_objective_winner_shares.correctness at horizon (higher).C_risk,0.0004
+single_objective_winner_shares.correctness at horizon (higher).D_adaptive,0.9976
+single_objective_winner_shares.unmet hours (lower).A_weak,0.8564
+single_objective_winner_shares.unmet hours (lower).B_strict,0.0
+single_objective_winner_shares.unmet hours (lower).C_risk,0.1436
+single_objective_winner_shares.unmet hours (lower).D_adaptive,0.0
+"utility_forms.net (paper: value - errL - lamH errH, lamH sampled 1-50).A_weak",0.0192
+"utility_forms.net (paper: value - errL - lamH errH, lamH sampled 1-50).B_strict",0.1212
+"utility_forms.net (paper: value - errL - lamH errH, lamH sampled 1-50).C_risk",0.0224
+"utility_forms.net (paper: value - errL - lamH errH, lamH sampled 1-50).D_adaptive",0.8372
+utility_forms.net with lamH fixed at 1.A_weak,0.0452
+utility_forms.net with lamH fixed at 1.B_strict,0.0268
+utility_forms.net with lamH fixed at 1.C_risk,0.0236
+utility_forms.net with lamH fixed at 1.D_adaptive,0.9044
+utility_forms.net with lamH fixed at 5.A_weak,0.0248
+utility_forms.net with lamH fixed at 5.B_strict,0.0588
+utility_forms.net with lamH fixed at 5.C_risk,0.025
+utility_forms.net with lamH fixed at 5.D_adaptive,0.8914
+utility_forms.net with lamH fixed at 10.A_weak,0.0124
+utility_forms.net with lamH fixed at 10.B_strict,0.1098
+utility_forms.net with lamH fixed at 10.C_risk,0.0244
+utility_forms.net with lamH fixed at 10.D_adaptive,0.8534
+utility_forms.net with lamH fixed at 20.A_weak,0.006
+utility_forms.net with lamH fixed at 20.B_strict,0.204
+utility_forms.net with lamH fixed at 20.C_risk,0.0238
+utility_forms.net with lamH fixed at 20.D_adaptive,0.7662
+utility_forms.net with lamH fixed at 50.A_weak,0.0012
+utility_forms.net with lamH fixed at 50.B_strict,0.3478
+utility_forms.net with lamH fixed at 50.C_risk,0.0258
+utility_forms.net with lamH fixed at 50.D_adaptive,0.6252
+utility_forms.errors counted once: value - (lamH - 1) errH.A_weak,0.0464
+utility_forms.errors counted once: value - (lamH - 1) errH.B_strict,0.0682
+utility_forms.errors counted once: value - (lamH - 1) errH.C_risk,0.0318
+utility_forms.errors counted once: value - (lamH - 1) errH.D_adaptive,0.8536
+utility_forms.value only.A_weak,0.1348
+utility_forms.value only.B_strict,0.002
+utility_forms.value only.C_risk,0.0412
+utility_forms.value only.D_adaptive,0.822
+utility_forms.exposure only: -(errL + lamH errH).A_weak,0.0
+utility_forms.exposure only: -(errL + lamH errH).B_strict,0.6078
+utility_forms.exposure only: -(errL + lamH errH).C_risk,0.0104
+utility_forms.exposure only: -(errL + lamH errH).D_adaptive,0.3818
+constraint_based.errH within 25% of best attainable in the run.A_weak,0.0022
+constraint_based.errH within 25% of best attainable in the run.B_strict,0.0918
+constraint_based.errH within 25% of best attainable in the run.C_risk,0.0824
+constraint_based.errH within 25% of best attainable in the run.D_adaptive,0.8236
+constraint_based.errH within 25% of best attainable in the run.no_feasible_regime,0.0
+constraint_based.errH within 10% of best attainable.A_weak,0.0004
+constraint_based.errH within 10% of best attainable.B_strict,0.2796
+constraint_based.errH within 10% of best attainable.C_risk,0.082
+constraint_based.errH within 10% of best attainable.D_adaptive,0.638
+constraint_based.errH within 10% of best attainable.no_feasible_regime,0.0
+constraint_based.errH below 0.005 (absolute).A_weak,0.0052
+constraint_based.errH below 0.005 (absolute).B_strict,0.0268
+constraint_based.errH below 0.005 (absolute).C_risk,0.0064
+constraint_based.errH below 0.005 (absolute).D_adaptive,0.0864
+constraint_based.errH below 0.005 (absolute).no_feasible_regime,0.8752
+constraint_based.errH below 0.002 (absolute).A_weak,0.0002
+constraint_based.errH below 0.002 (absolute).B_strict,0.0044
+constraint_based.errH below 0.002 (absolute).C_risk,0.0006
+constraint_based.errH below 0.002 (absolute).D_adaptive,0.0034
+constraint_based.errH below 0.002 (absolute).no_feasible_regime,0.9914
+pareto.objectives[0],value
+pareto.objectives[1],errH
+pareto.objectives[2],errL
+pareto.objectives[3],mean wait
+pareto.objectives[4],CaR
+pareto.share_non_dominated_A_to_D.A_weak,0.9926
+pareto.share_non_dominated_A_to_D.B_strict,0.9998
+pareto.share_non_dominated_A_to_D.C_risk,0.9964
+pareto.share_non_dominated_A_to_D.D_adaptive,0.9994
+pareto.share_non_dominated_A_to_E.A_weak,0.9924
+pareto.share_non_dominated_A_to_E.B_strict,0.9994
+pareto.share_non_dominated_A_to_E.C_risk,0.9962
+pareto.share_non_dominated_A_to_E.D_adaptive,0.9844
+pareto.share_non_dominated_A_to_E.E_adaptive_expertise,0.9996
+pareto.mean_front_size_A_to_D,3.9882
+pareto.share_D_dominates_B,0.0
+pareto.share_B_dominates_D,0.0002
+tradeoff_D_value_B_errH,0.5656

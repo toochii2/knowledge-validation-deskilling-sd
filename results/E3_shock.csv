@@ -1,0 +1,745 @@
+quantity,value
+n_vectors,5000
+shocks.primary +0.15 for 6 months.shock[0],96.0
+shocks.primary +0.15 for 6 months.shock[1],6.0
+shocks.primary +0.15 for 6 months.shock[2],0.15
+shocks.primary +0.15 for 6 months.arms.A_weak.E_ratio_at_onset.p10,0.4548961206570381
+shocks.primary +0.15 for 6 months.arms.A_weak.E_ratio_at_onset.p50,0.9243583458222198
+shocks.primary +0.15 for 6 months.arms.A_weak.E_ratio_at_onset.p90,0.9926541244552386
+shocks.primary +0.15 for 6 months.arms.A_weak.E_ratio_at_onset.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.A_weak.catch_H_during_shock.p10,0.3776825808917289
+shocks.primary +0.15 for 6 months.arms.A_weak.catch_H_during_shock.p50,0.530768912421255
+shocks.primary +0.15 for 6 months.arms.A_weak.catch_H_during_shock.p90,0.6496542456217413
+shocks.primary +0.15 for 6 months.arms.A_weak.catch_H_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.A_weak.erroneous_admitted_during_shock.p10,180.3828837043188
+shocks.primary +0.15 for 6 months.arms.A_weak.erroneous_admitted_during_shock.p50,351.81235595436635
+shocks.primary +0.15 for 6 months.arms.A_weak.erroneous_admitted_during_shock.p90,731.041566194608
+shocks.primary +0.15 for 6 months.arms.A_weak.erroneous_admitted_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.A_weak.excess_erroneous_admitted.p10,56.06893512654008
+shocks.primary +0.15 for 6 months.arms.A_weak.excess_erroneous_admitted.p50,115.73695165179579
+shocks.primary +0.15 for 6 months.arms.A_weak.excess_erroneous_admitted.p90,241.86224787054306
+shocks.primary +0.15 for 6 months.arms.A_weak.excess_erroneous_admitted.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.A_weak.excess_exposure.p10,0.1387193992601197
+shocks.primary +0.15 for 6 months.arms.A_weak.excess_exposure.p50,0.3435188269641153
+shocks.primary +0.15 for 6 months.arms.A_weak.excess_exposure.p90,1.398805789511529
+shocks.primary +0.15 for 6 months.arms.A_weak.excess_exposure.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.A_weak.max_Q_drop_vs_noshock.p10,0.010849920832406768
+shocks.primary +0.15 for 6 months.arms.A_weak.max_Q_drop_vs_noshock.p50,0.015561133833907281
+shocks.primary +0.15 for 6 months.arms.A_weak.max_Q_drop_vs_noshock.p90,0.020343198982585766
+shocks.primary +0.15 for 6 months.arms.A_weak.max_Q_drop_vs_noshock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.A_weak.recovery_months.p10,1.75
+shocks.primary +0.15 for 6 months.arms.A_weak.recovery_months.p50,9.0
+shocks.primary +0.15 for 6 months.arms.A_weak.recovery_months.p90,15.0
+shocks.primary +0.15 for 6 months.arms.A_weak.recovery_months.n_finite,4680
+shocks.primary +0.15 for 6 months.arms.A_weak.recovery_months.censored_share,0.064
+shocks.primary +0.15 for 6 months.arms.B_strict.E_ratio_at_onset.p10,0.6022400018572789
+shocks.primary +0.15 for 6 months.arms.B_strict.E_ratio_at_onset.p50,0.927215187134014
+shocks.primary +0.15 for 6 months.arms.B_strict.E_ratio_at_onset.p90,0.9892064334814195
+shocks.primary +0.15 for 6 months.arms.B_strict.E_ratio_at_onset.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.B_strict.catch_H_during_shock.p10,0.44829578780459334
+shocks.primary +0.15 for 6 months.arms.B_strict.catch_H_during_shock.p50,0.6171346664527602
+shocks.primary +0.15 for 6 months.arms.B_strict.catch_H_during_shock.p90,0.7472983526891452
+shocks.primary +0.15 for 6 months.arms.B_strict.catch_H_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.B_strict.erroneous_admitted_during_shock.p10,64.32948776309308
+shocks.primary +0.15 for 6 months.arms.B_strict.erroneous_admitted_during_shock.p50,125.93106083584033
+shocks.primary +0.15 for 6 months.arms.B_strict.erroneous_admitted_during_shock.p90,270.5063598421451
+shocks.primary +0.15 for 6 months.arms.B_strict.erroneous_admitted_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.B_strict.excess_erroneous_admitted.p10,16.73896812618442
+shocks.primary +0.15 for 6 months.arms.B_strict.excess_erroneous_admitted.p50,35.666080772081045
+shocks.primary +0.15 for 6 months.arms.B_strict.excess_erroneous_admitted.p90,80.5320950993725
+shocks.primary +0.15 for 6 months.arms.B_strict.excess_erroneous_admitted.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.B_strict.excess_exposure.p10,0.06879987411443113
+shocks.primary +0.15 for 6 months.arms.B_strict.excess_exposure.p50,0.17814274402034924
+shocks.primary +0.15 for 6 months.arms.B_strict.excess_exposure.p90,0.7361841546436169
+shocks.primary +0.15 for 6 months.arms.B_strict.excess_exposure.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.B_strict.max_Q_drop_vs_noshock.p10,0.005157276711138481
+shocks.primary +0.15 for 6 months.arms.B_strict.max_Q_drop_vs_noshock.p50,0.008287011360968932
+shocks.primary +0.15 for 6 months.arms.B_strict.max_Q_drop_vs_noshock.p90,0.01276846385212496
+shocks.primary +0.15 for 6 months.arms.B_strict.max_Q_drop_vs_noshock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.B_strict.recovery_months.p10,0.0
+shocks.primary +0.15 for 6 months.arms.B_strict.recovery_months.p50,0.0
+shocks.primary +0.15 for 6 months.arms.B_strict.recovery_months.p90,4.25
+shocks.primary +0.15 for 6 months.arms.B_strict.recovery_months.n_finite,4999
+shocks.primary +0.15 for 6 months.arms.B_strict.recovery_months.censored_share,0.0002
+shocks.primary +0.15 for 6 months.arms.C_risk.E_ratio_at_onset.p10,0.4900882010132259
+shocks.primary +0.15 for 6 months.arms.C_risk.E_ratio_at_onset.p50,0.9059645915983927
+shocks.primary +0.15 for 6 months.arms.C_risk.E_ratio_at_onset.p90,0.9864392485116843
+shocks.primary +0.15 for 6 months.arms.C_risk.E_ratio_at_onset.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.C_risk.catch_H_during_shock.p10,0.43826570615898136
+shocks.primary +0.15 for 6 months.arms.C_risk.catch_H_during_shock.p50,0.6065992496205879
+shocks.primary +0.15 for 6 months.arms.C_risk.catch_H_during_shock.p90,0.7314474874443875
+shocks.primary +0.15 for 6 months.arms.C_risk.catch_H_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.C_risk.erroneous_admitted_during_shock.p10,87.00715048314228
+shocks.primary +0.15 for 6 months.arms.C_risk.erroneous_admitted_during_shock.p50,171.36816818031656
+shocks.primary +0.15 for 6 months.arms.C_risk.erroneous_admitted_during_shock.p90,364.64377550399223
+shocks.primary +0.15 for 6 months.arms.C_risk.erroneous_admitted_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.C_risk.excess_erroneous_admitted.p10,24.476978960399457
+shocks.primary +0.15 for 6 months.arms.C_risk.excess_erroneous_admitted.p50,50.52334575716799
+shocks.primary +0.15 for 6 months.arms.C_risk.excess_erroneous_admitted.p90,108.5568492460626
+shocks.primary +0.15 for 6 months.arms.C_risk.excess_erroneous_admitted.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.C_risk.excess_exposure.p10,0.08777195747425277
+shocks.primary +0.15 for 6 months.arms.C_risk.excess_exposure.p50,0.21204132014589328
+shocks.primary +0.15 for 6 months.arms.C_risk.excess_exposure.p90,0.8244899575543007
+shocks.primary +0.15 for 6 months.arms.C_risk.excess_exposure.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.C_risk.max_Q_drop_vs_noshock.p10,0.00656969061297178
+shocks.primary +0.15 for 6 months.arms.C_risk.max_Q_drop_vs_noshock.p50,0.010199334459867815
+shocks.primary +0.15 for 6 months.arms.C_risk.max_Q_drop_vs_noshock.p90,0.014851034798833578
+shocks.primary +0.15 for 6 months.arms.C_risk.max_Q_drop_vs_noshock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.C_risk.recovery_months.p10,0.0
+shocks.primary +0.15 for 6 months.arms.C_risk.recovery_months.p50,0.5
+shocks.primary +0.15 for 6 months.arms.C_risk.recovery_months.p90,7.25
+shocks.primary +0.15 for 6 months.arms.C_risk.recovery_months.n_finite,4995
+shocks.primary +0.15 for 6 months.arms.C_risk.recovery_months.censored_share,0.001
+shocks.primary +0.15 for 6 months.arms.D_adaptive.E_ratio_at_onset.p10,0.5476813945794187
+shocks.primary +0.15 for 6 months.arms.D_adaptive.E_ratio_at_onset.p50,0.9145401820039084
+shocks.primary +0.15 for 6 months.arms.D_adaptive.E_ratio_at_onset.p90,0.9885256904964446
+shocks.primary +0.15 for 6 months.arms.D_adaptive.E_ratio_at_onset.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_adaptive.catch_H_during_shock.p10,0.3014918957847332
+shocks.primary +0.15 for 6 months.arms.D_adaptive.catch_H_during_shock.p50,0.5156332934126748
+shocks.primary +0.15 for 6 months.arms.D_adaptive.catch_H_during_shock.p90,0.6827721786114579
+shocks.primary +0.15 for 6 months.arms.D_adaptive.catch_H_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_adaptive.erroneous_admitted_during_shock.p10,58.27397819976428
+shocks.primary +0.15 for 6 months.arms.D_adaptive.erroneous_admitted_during_shock.p50,144.0774508889724
+shocks.primary +0.15 for 6 months.arms.D_adaptive.erroneous_admitted_during_shock.p90,359.89191445951855
+shocks.primary +0.15 for 6 months.arms.D_adaptive.erroneous_admitted_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_adaptive.excess_erroneous_admitted.p10,15.212598860608782
+shocks.primary +0.15 for 6 months.arms.D_adaptive.excess_erroneous_admitted.p50,42.98109636764539
+shocks.primary +0.15 for 6 months.arms.D_adaptive.excess_erroneous_admitted.p90,106.51711744859455
+shocks.primary +0.15 for 6 months.arms.D_adaptive.excess_erroneous_admitted.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_adaptive.excess_exposure.p10,0.07129363404686317
+shocks.primary +0.15 for 6 months.arms.D_adaptive.excess_exposure.p50,0.18371106442586396
+shocks.primary +0.15 for 6 months.arms.D_adaptive.excess_exposure.p90,0.6951651407445253
+shocks.primary +0.15 for 6 months.arms.D_adaptive.excess_exposure.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_adaptive.max_Q_drop_vs_noshock.p10,0.0042163990192137565
+shocks.primary +0.15 for 6 months.arms.D_adaptive.max_Q_drop_vs_noshock.p50,0.008769355311550098
+shocks.primary +0.15 for 6 months.arms.D_adaptive.max_Q_drop_vs_noshock.p90,0.013855374966905323
+shocks.primary +0.15 for 6 months.arms.D_adaptive.max_Q_drop_vs_noshock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_adaptive.recovery_months.p10,0.0
+shocks.primary +0.15 for 6 months.arms.D_adaptive.recovery_months.p50,0.0
+shocks.primary +0.15 for 6 months.arms.D_adaptive.recovery_months.p90,5.8250000000000455
+shocks.primary +0.15 for 6 months.arms.D_adaptive.recovery_months.n_finite,4998
+shocks.primary +0.15 for 6 months.arms.D_adaptive.recovery_months.censored_share,0.0004
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.E_ratio_at_onset.p10,0.6023680423880817
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.E_ratio_at_onset.p50,0.9246766083562445
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.E_ratio_at_onset.p90,0.9896479513751988
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.E_ratio_at_onset.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.catch_H_during_shock.p10,0.30246649858335345
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.catch_H_during_shock.p50,0.5166820623323243
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.catch_H_during_shock.p90,0.6836167629716574
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.catch_H_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.p10,56.25354658328501
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.p50,138.20288887867338
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.p90,340.2280370565938
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.excess_erroneous_admitted.p10,14.561498015477474
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.excess_erroneous_admitted.p50,41.14329883892456
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.excess_erroneous_admitted.p90,100.41939442726347
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.excess_erroneous_admitted.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.excess_exposure.p10,0.06933187034957745
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.excess_exposure.p50,0.1785954537491487
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.excess_exposure.p90,0.6751539381728775
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.excess_exposure.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.p10,0.004071458171052833
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.p50,0.00854260435654236
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.p90,0.013543224408380829
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.recovery_months.p10,0.0
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.recovery_months.p50,0.0
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.recovery_months.p90,5.5
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.recovery_months.n_finite,4998
+shocks.primary +0.15 for 6 months.arms.E_adaptive_expertise.recovery_months.censored_share,0.0004
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.p10,1.0
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.p50,1.0
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.p90,1.0
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.p10,0.32723450333587145
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.p50,0.5349801763800407
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.p90,0.6978324494804878
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.p10,57.885705771110274
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.p50,141.94023252132246
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.p90,342.15688461332127
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.p10,15.142698692409663
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.p50,42.0984510606429
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.p90,101.1616686430109
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.excess_exposure.p10,0.07064129540519674
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.excess_exposure.p50,0.17958291914411376
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.excess_exposure.p90,0.6716842260742685
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.excess_exposure.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p10,0.0041942991662845324
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p50,0.008654153577955792
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p90,0.01347143709491907
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.recovery_months.p10,0.0
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.recovery_months.p50,0.0
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.recovery_months.p90,5.5
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.recovery_months.n_finite,4999
+shocks.primary +0.15 for 6 months.arms.D_expertise_reset_at_onset.recovery_months.censored_share,0.0002
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.E_ratio_at_onset.p10,0.5380942513201985
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.E_ratio_at_onset.p50,0.9139562580406666
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.E_ratio_at_onset.p90,0.9885207193961609
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.E_ratio_at_onset.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.catch_H_during_shock.p10,0.3154530844422921
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.catch_H_during_shock.p50,0.5291438122737253
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.catch_H_during_shock.p90,0.6942037549597032
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.catch_H_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.erroneous_admitted_during_shock.p10,57.76482537609406
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.erroneous_admitted_during_shock.p50,142.20896600539584
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.erroneous_admitted_during_shock.p90,347.9206302170991
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.erroneous_admitted_during_shock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.excess_erroneous_admitted.p10,15.149272235695108
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.excess_erroneous_admitted.p50,42.329679354519456
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.excess_erroneous_admitted.p90,103.25016630539916
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.excess_erroneous_admitted.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.excess_exposure.p10,0.07073036264819828
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.excess_exposure.p50,0.1809043767787718
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.excess_exposure.p90,0.6793925818275021
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.excess_exposure.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.max_Q_drop_vs_noshock.p10,0.0041915723592569456
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.max_Q_drop_vs_noshock.p50,0.008655390887878422
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.max_Q_drop_vs_noshock.p90,0.013480044336209744
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.max_Q_drop_vs_noshock.n_finite,5000
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.recovery_months.p10,0.0
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.recovery_months.p50,0.0
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.recovery_months.p90,5.5
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.recovery_months.n_finite,4998
+shocks.primary +0.15 for 6 months.arms.D_detection_independent_of_expertise.recovery_months.censored_share,0.0004
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.excess_exposure.p10,-0.09896851832644456
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.excess_exposure.p50,0.0010678242002662153
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.excess_exposure.p90,0.07044525092466165
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.excess_exposure.share_a_lower,0.4918
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.excess_exposure.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.p10,-9.249922036671029
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.p50,4.863321451006875
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.p90,36.61967244754208
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.share_a_lower,0.3442
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.p10,-0.002008925967197295
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.p50,0.00010802482610983155
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.p90,0.002763282442875162
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.share_a_lower,0.476
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.recovery_months.p10,-0.5
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.recovery_months.p50,0.0
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.recovery_months.p90,3.0
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.recovery_months.share_a_lower,0.12464985994397759
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.recovery_months.n,4998
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.p10,-0.1019477282306193
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.p50,-0.003033535456482883
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.p90,0.04367594412653304
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.share_a_lower,0.5862
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.p10,-0.22189791761787686
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.p50,-0.09089531168487919
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.p90,0.004519056984354493
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.share_a_lower,0.8878
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.p10,0.0005046404381534712
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.p50,0.0032779776187079612
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.p90,0.021136132491253734
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.share_a_lower,0.0502
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.p10,0.3339013119816457
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.p50,1.4114240112086343
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.p90,6.242441473682972
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.share_a_lower,0.006
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.p10,6.0774454481815623e-05
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.p50,0.00018828102575513261
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.p90,0.00049399394466495
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.share_a_lower,0.0126
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.p10,0.0
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.p50,0.0
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.p90,0.5
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.share_a_lower,0.017006802721088437
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.n,4998
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.p10,-0.04994882953016607
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.p50,-0.00817034420350582
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.p90,-0.0007554532233600573
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.share_a_lower,0.9998
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.p10,-0.011726690598081374
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.p50,-0.00010594092837129532
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.p90,0.009505985052967613
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.share_a_lower,0.5336
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.p10,4.064363871498847e-05
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.p50,0.001481575904655294
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.p90,0.022543872892467346
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.share_a_lower,0.0432
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.p10,0.005966979980559374
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.p50,0.3102658743597839
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.p90,5.5443877556213135
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.share_a_lower,0.0474
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p10,5.608628234732295e-07
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p50,4.084780163016166e-05
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p90,0.0005434342739964133
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.share_a_lower,0.0678
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.p10,0.0
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.p50,0.0
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.p90,0.5
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.share_a_lower,0.02180872348939576
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.n,4998
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.p10,-0.4523186054205814
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.p50,-0.08545981799609159
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.p90,-0.011474309503555402
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.share_a_lower,1.0
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.n,5000
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.p10,-0.0554835003064157
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.p50,-0.0065833050651860625
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.p90,-0.0005528202459921971
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.share_a_lower,0.9998
+shocks.primary +0.15 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.n,5000
+shocks.primary +0.15 for 6 months.comparisons.expertise_share_of_D_excess_exposure.median_ratio_reset_to_D,0.9923885641825125
+shocks.primary +0.15 for 6 months.comparisons.expertise_share_of_D_excess_exposure.median_abs_difference_over_median_D,0.008064706985861373
+shocks.sensitivity +0.30 for 6 months.shock[0],96.0
+shocks.sensitivity +0.30 for 6 months.shock[1],6.0
+shocks.sensitivity +0.30 for 6 months.shock[2],0.3
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.E_ratio_at_onset.p10,0.6022400018572789
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.E_ratio_at_onset.p50,0.927215187134014
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.E_ratio_at_onset.p90,0.9892064334814195
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.E_ratio_at_onset.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.catch_H_during_shock.p10,0.4620949037646982
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.catch_H_during_shock.p50,0.6276047050941884
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.catch_H_during_shock.p90,0.7551292804373931
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.catch_H_during_shock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.erroneous_admitted_during_shock.p10,82.09696288953937
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.erroneous_admitted_during_shock.p50,161.00253841361874
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.erroneous_admitted_during_shock.p90,348.62525861706837
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.erroneous_admitted_during_shock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.excess_erroneous_admitted.p10,33.55455361378391
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.excess_erroneous_admitted.p50,70.85524713517898
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.excess_erroneous_admitted.p90,156.20858593587164
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.excess_erroneous_admitted.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.excess_exposure.p10,0.1365069752735686
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.excess_exposure.p50,0.3532757817029726
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.excess_exposure.p90,1.438632895469979
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.excess_exposure.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.max_Q_drop_vs_noshock.p10,0.010159841188560382
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.max_Q_drop_vs_noshock.p50,0.016338306538888125
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.max_Q_drop_vs_noshock.p90,0.024937704806591535
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.max_Q_drop_vs_noshock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.recovery_months.p10,0.25
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.recovery_months.p50,7.75
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.recovery_months.p90,14.0
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.recovery_months.n_finite,4819
+shocks.sensitivity +0.30 for 6 months.arms.B_strict.recovery_months.censored_share,0.0362
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.E_ratio_at_onset.p10,0.5476813945794187
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.E_ratio_at_onset.p50,0.9145401820039084
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.E_ratio_at_onset.p90,0.9885256904964446
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.E_ratio_at_onset.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.catch_H_during_shock.p10,0.31155258714174733
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.catch_H_during_shock.p50,0.5254242345050397
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.catch_H_during_shock.p90,0.6914415501788601
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.catch_H_during_shock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.erroneous_admitted_during_shock.p10,73.59281896197251
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.erroneous_admitted_during_shock.p50,186.67206564121676
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.erroneous_admitted_during_shock.p90,461.0711544301881
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.erroneous_admitted_during_shock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.excess_erroneous_admitted.p10,30.070784088515367
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.excess_erroneous_admitted.p50,84.72815353291567
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.excess_erroneous_admitted.p90,208.2048612333471
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.excess_erroneous_admitted.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.excess_exposure.p10,0.14126090917207845
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.excess_exposure.p50,0.3620018912405568
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.excess_exposure.p90,1.374559803510757
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.excess_exposure.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.max_Q_drop_vs_noshock.p10,0.008309693802474694
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.max_Q_drop_vs_noshock.p50,0.017306231687393092
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.max_Q_drop_vs_noshock.p90,0.027288571962719166
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.max_Q_drop_vs_noshock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.recovery_months.p10,0.0
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.recovery_months.p50,9.0
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.recovery_months.p90,15.25
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.recovery_months.n_finite,4573
+shocks.sensitivity +0.30 for 6 months.arms.D_adaptive.recovery_months.censored_share,0.0854
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.E_ratio_at_onset.p10,0.6023680423880817
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.E_ratio_at_onset.p50,0.9246766083562445
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.E_ratio_at_onset.p90,0.9896479513751988
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.E_ratio_at_onset.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.catch_H_during_shock.p10,0.31353785685344343
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.catch_H_during_shock.p50,0.5261119000348253
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.catch_H_during_shock.p90,0.6934526941465602
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.catch_H_during_shock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.p10,71.0671338838046
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.p50,178.56274257945483
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.p90,436.70936261961566
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.excess_erroneous_admitted.p10,28.80866679270553
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.excess_erroneous_admitted.p50,81.4567237522109
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.excess_erroneous_admitted.p90,196.40384871977443
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.excess_erroneous_admitted.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.excess_exposure.p10,0.1380145629871742
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.excess_exposure.p50,0.35321832377206885
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.excess_exposure.p90,1.342886173149297
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.excess_exposure.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.p10,0.008002948692738631
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.p50,0.016856876479109217
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.p90,0.02672954705081918
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.recovery_months.p10,0.0
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.recovery_months.p50,8.75
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.recovery_months.p90,15.25
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.recovery_months.n_finite,4592
+shocks.sensitivity +0.30 for 6 months.arms.E_adaptive_expertise.recovery_months.censored_share,0.0816
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.p10,1.0
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.p50,1.0
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.p90,1.0
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.p10,0.336399012583676
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.p50,0.5458341985258119
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.p90,0.7062852882568573
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.p10,73.36434100101519
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.p50,184.41557662821373
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.p90,439.2855697423353
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.p10,29.995118725427623
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.p50,83.19702517668341
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.p90,197.5545181875944
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.excess_exposure.p10,0.14047264314792934
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.excess_exposure.p50,0.3549004020278513
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.excess_exposure.p90,1.3320309028001323
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.excess_exposure.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p10,0.008248015969783074
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p50,0.01707202997302959
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p90,0.02647458841917805
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.n_finite,5000
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.recovery_months.p10,0.0
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.recovery_months.p50,9.0
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.recovery_months.p90,15.25
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.recovery_months.n_finite,4618
+shocks.sensitivity +0.30 for 6 months.arms.D_expertise_reset_at_onset.recovery_months.censored_share,0.0764
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.excess_exposure.p10,-0.19322069380589454
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.excess_exposure.p50,0.001518406453301327
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.excess_exposure.p90,0.13647144014658358
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.excess_exposure.share_a_lower,0.4916
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.excess_exposure.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.p10,-17.841188514425532
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.p50,9.462053337997919
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.p90,70.4470547813841
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.share_a_lower,0.3468
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.p10,-0.003820608998818975
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.p50,0.00027106451744524085
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.p90,0.005346090809605565
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.share_a_lower,0.4716
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.recovery_months.p10,-3.25
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.recovery_months.p50,0.5
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.recovery_months.p90,5.75
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.recovery_months.share_a_lower,0.3505747126436782
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.recovery_months.n,4524
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.p10,-0.1019477282306193
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.p50,-0.003033535456482883
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.p90,0.04367594412653304
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.share_a_lower,0.5862
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.p10,-0.22330752856709218
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.p50,-0.09071603810869688
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.p90,0.0046652103153687185
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.share_a_lower,0.8888
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.p10,0.0009716649934559729
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.p50,0.006373075201830718
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.p90,0.040018113959831215
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.share_a_lower,0.0526
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.p10,0.6638239053501813
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.p50,2.7479778541498874
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.p90,11.932222368898435
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.share_a_lower,0.0064
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.p10,0.00011725143428049644
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.p50,0.0003630579349247487
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.p90,0.0009388721002151157
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.share_a_lower,0.0132
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.p10,0.0
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.p50,0.25
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.p90,0.75
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.share_a_lower,0.09270650263620386
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.n,4552
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.p10,-0.04994882953016607
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.p50,-0.00817034420350582
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.p90,-0.0007554532233600573
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.share_a_lower,0.9998
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.p10,-0.011406885672747606
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.p50,-9.11927406057611e-05
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.p90,0.009502700268750261
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.share_a_lower,0.5318
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.p10,2.0777754723509682e-05
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.p50,0.002605934818386099
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.p90,0.042647114973114277
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.share_a_lower,0.0802
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.p10,0.003558937407828112
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.p50,0.5250787031275905
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.p90,10.523481052702541
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.share_a_lower,0.0774
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p10,7.519927788246513e-08
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p50,6.867033064239525e-05
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p90,0.001035506947982679
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.share_a_lower,0.0956
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.p10,0.0
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.p50,0.0
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.p90,0.5
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.share_a_lower,0.04866286716352477
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.n,4562
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.p10,-0.4523186054205814
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.p50,-0.08545981799609159
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.p90,-0.011474309503555402
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.share_a_lower,1.0
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.p10,-0.05467365776035638
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.p50,-0.006405360056706999
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.p90,-0.0005251622412486167
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.share_a_lower,0.9998
+shocks.sensitivity +0.30 for 6 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.n,5000
+shocks.sensitivity +0.30 for 6 months.comparisons.expertise_share_of_D_excess_exposure.median_ratio_reset_to_D,0.992963208562931
+shocks.sensitivity +0.30 for 6 months.comparisons.expertise_share_of_D_excess_exposure.median_abs_difference_over_median_D,0.007198677358993156
+shocks.sensitivity +0.15 for 12 months.shock[0],96.0
+shocks.sensitivity +0.15 for 12 months.shock[1],12.0
+shocks.sensitivity +0.15 for 12 months.shock[2],0.15
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.E_ratio_at_onset.p10,0.6022400018572789
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.E_ratio_at_onset.p50,0.927215187134014
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.E_ratio_at_onset.p90,0.9892064334814195
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.E_ratio_at_onset.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.catch_H_during_shock.p10,0.4513435769561726
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.catch_H_during_shock.p50,0.6193652320361254
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.catch_H_during_shock.p90,0.7484868300214578
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.catch_H_during_shock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.erroneous_admitted_during_shock.p10,128.338389952118
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.erroneous_admitted_during_shock.p50,249.2055663113827
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.erroneous_admitted_during_shock.p90,534.8817385064473
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.erroneous_admitted_during_shock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.excess_erroneous_admitted.p10,32.6162270719185
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.excess_erroneous_admitted.p50,69.22995263053275
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.excess_erroneous_admitted.p90,152.4025633098211
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.excess_erroneous_admitted.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.excess_exposure.p10,0.12366239746599055
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.excess_exposure.p50,0.32131820182048054
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.excess_exposure.p90,1.3142681419271582
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.excess_exposure.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.max_Q_drop_vs_noshock.p10,0.008711857524563327
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.max_Q_drop_vs_noshock.p50,0.013956778717361507
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.max_Q_drop_vs_noshock.p90,0.021479603339950203
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.max_Q_drop_vs_noshock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.recovery_months.p10,0.0
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.recovery_months.p50,4.5
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.recovery_months.p90,10.0
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.recovery_months.n_finite,4479
+shocks.sensitivity +0.15 for 12 months.arms.B_strict.recovery_months.censored_share,0.1042
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.E_ratio_at_onset.p10,0.5476813945794187
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.E_ratio_at_onset.p50,0.9145401820039084
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.E_ratio_at_onset.p90,0.9885256904964446
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.E_ratio_at_onset.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.catch_H_during_shock.p10,0.3028279909906211
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.catch_H_during_shock.p50,0.5174888885842317
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.catch_H_during_shock.p90,0.6849969690668138
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.catch_H_during_shock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.erroneous_admitted_during_shock.p10,116.15084966557458
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.erroneous_admitted_during_shock.p50,285.63700758995384
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.erroneous_admitted_during_shock.p90,701.7734520470801
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.erroneous_admitted_during_shock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.excess_erroneous_admitted.p10,30.230419557315845
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.excess_erroneous_admitted.p50,82.71692240705349
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.excess_erroneous_admitted.p90,198.0545672458326
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.excess_erroneous_admitted.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.excess_exposure.p10,0.12850251004157948
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.excess_exposure.p50,0.3305236164420605
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.excess_exposure.p90,1.2575063144365153
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.excess_exposure.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.max_Q_drop_vs_noshock.p10,0.007322539651128935
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.max_Q_drop_vs_noshock.p50,0.01498576245008404
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.max_Q_drop_vs_noshock.p90,0.02328547854785734
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.max_Q_drop_vs_noshock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.recovery_months.p10,0.0
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.recovery_months.p50,5.25
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.recovery_months.p90,10.5
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.recovery_months.n_finite,4023
+shocks.sensitivity +0.15 for 12 months.arms.D_adaptive.recovery_months.censored_share,0.1954
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.E_ratio_at_onset.p10,0.6023680423880817
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.E_ratio_at_onset.p50,0.9246766083562445
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.E_ratio_at_onset.p90,0.9896479513751988
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.E_ratio_at_onset.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.catch_H_during_shock.p10,0.3031909138435603
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.catch_H_during_shock.p50,0.5178991806212082
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.catch_H_during_shock.p90,0.6853070045037396
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.catch_H_during_shock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.p10,112.21735651892723
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.p50,274.2226838812785
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.p90,666.5734802997
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.erroneous_admitted_during_shock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.excess_erroneous_admitted.p10,28.987018824252118
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.excess_erroneous_admitted.p50,79.70934176768395
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.excess_erroneous_admitted.p90,187.31112448618634
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.excess_erroneous_admitted.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.excess_exposure.p10,0.12494853771207425
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.excess_exposure.p50,0.32133345105341027
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.excess_exposure.p90,1.2124335828525934
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.excess_exposure.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.p10,0.0070607978064167526
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.p50,0.014636799203510631
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.p90,0.022816179652339865
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.max_Q_drop_vs_noshock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.recovery_months.p10,0.0
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.recovery_months.p50,5.0
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.recovery_months.p90,10.5
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.recovery_months.n_finite,4058
+shocks.sensitivity +0.15 for 12 months.arms.E_adaptive_expertise.recovery_months.censored_share,0.1884
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.p10,1.0
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.p50,1.0
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.p90,1.0
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.E_ratio_at_onset.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.p10,0.3264975674980133
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.p50,0.5358812799333049
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.p90,0.6983636142342294
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.catch_H_during_shock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.p10,115.42704715777222
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.p50,281.78636017240785
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.p90,674.1141511012052
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.erroneous_admitted_during_shock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.p10,30.140962248828696
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.p50,81.14033017854915
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.p90,188.64463570620293
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.excess_erroneous_admitted.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.excess_exposure.p10,0.1272938534902955
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.excess_exposure.p50,0.32401171368597065
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.excess_exposure.p90,1.211069771980494
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.excess_exposure.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p10,0.007292156655154347
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p50,0.014774841181760034
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p90,0.022546046667297297
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.max_Q_drop_vs_noshock.n_finite,5000
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.recovery_months.p10,0.0
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.recovery_months.p50,5.0
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.recovery_months.p90,10.5
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.recovery_months.n_finite,4093
+shocks.sensitivity +0.15 for 12 months.arms.D_expertise_reset_at_onset.recovery_months.censored_share,0.1814
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.excess_exposure.p10,-0.17648545288342546
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.excess_exposure.p50,0.0022629012722400477
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.excess_exposure.p90,0.12714174440304432
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.excess_exposure.share_a_lower,0.488
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.excess_exposure.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.p10,-17.82303360329105
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.p50,9.463446651450736
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.p90,66.79553574776253
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.share_a_lower,0.3498
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.excess_erroneous_admitted.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.p10,-0.0033412201709444476
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.p50,0.0004332115474222076
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.p90,0.004858936463009201
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.share_a_lower,0.4558
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.max_Q_drop_vs_noshock.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.recovery_months.p10,-2.75
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.recovery_months.p50,0.0
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.recovery_months.p90,4.75
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.recovery_months.share_a_lower,0.3155066530194473
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.recovery_months.n,3908
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.p10,-0.1019477282306193
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.p50,-0.003033535456482883
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.p90,0.04367594412653304
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.share_a_lower,0.5862
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.E_ratio_at_onset.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.p10,-0.22364100920110935
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.p50,-0.09103771720780407
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.p90,0.004154942681704763
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.share_a_lower,0.888
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus B_strict.catch_H_during_shock.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.p10,0.001037089331308319
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.p50,0.006022142768440292
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.p90,0.037825832258213864
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.share_a_lower,0.043
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_exposure.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.p10,0.6155069310486898
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.p50,2.5006399244877073
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.p90,10.688630147163096
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.share_a_lower,0.0102
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.excess_erroneous_admitted.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.p10,9.067904807095185e-05
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.p50,0.0002945345679028488
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.p90,0.000728186287887056
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.share_a_lower,0.0258
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.max_Q_drop_vs_noshock.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.p10,0.0
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.p50,0.25
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.p90,0.75
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.share_a_lower,0.0740276035131744
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.recovery_months.n,3985
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.p10,-0.04994882953016607
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.p50,-0.00817034420350582
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.p90,-0.0007554532233600573
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.share_a_lower,0.9998
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.E_ratio_at_onset.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.p10,-0.011292431814099307
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.p50,-7.68748032723976e-05
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.p90,0.009582867374344519
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.share_a_lower,0.5266
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus E_adaptive_expertise.catch_H_during_shock.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.p10,6.308671711826727e-05
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.p50,0.00246819004093575
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.p90,0.03886602674838255
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.share_a_lower,0.0428
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_exposure.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.p10,0.008397885945082707
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.p50,0.4983942721109713
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.p90,9.387509259016884
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.share_a_lower,0.0538
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.excess_erroneous_admitted.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p10,4.756677112638388e-07
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p50,5.945156343567515e-05
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.p90,0.0008287189036125465
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.share_a_lower,0.08
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.max_Q_drop_vs_noshock.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.p10,0.0
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.p50,0.0
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.p90,0.5
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.share_a_lower,0.0211864406779661
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.recovery_months.n,4012
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.p10,-0.4523186054205814
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.p50,-0.08545981799609159
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.p90,-0.011474309503555402
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.share_a_lower,1.0
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.E_ratio_at_onset.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.p10,-0.0522536033223499
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.p50,-0.005820177353966283
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.p90,-0.0004658591939468269
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.share_a_lower,0.9998
+shocks.sensitivity +0.15 for 12 months.comparisons.D_adaptive minus D_expertise_reset_at_onset.catch_H_during_shock.n,5000
+shocks.sensitivity +0.15 for 12 months.comparisons.expertise_share_of_D_excess_exposure.median_ratio_reset_to_D,0.9930626120675904
+shocks.sensitivity +0.15 for 12 months.comparisons.expertise_share_of_D_excess_exposure.median_abs_difference_over_median_D,0.007467514931322355
+checks.floor_hits_A_weak,0
+checks.max_hour_identity_error_A_weak,1.1368683772161603e-13
+checks.floor_hits_B_strict,0
+checks.max_hour_identity_error_B_strict,1.1368683772161603e-13
+checks.floor_hits_C_risk,0
+checks.max_hour_identity_error_C_risk,5.684341886080802e-14
+checks.floor_hits_D_adaptive,0
+checks.max_hour_identity_error_D_adaptive,5.684341886080802e-14
+checks.floor_hits_E_adaptive_expertise,0
+checks.max_hour_identity_error_E_adaptive_expertise,1.1368683772161603e-13
+checks.dt_halving_max_abs_change_excess_exposure,0.000148215662801654
+checks.dt_halving_median_excess_exposure,0.16270710712160324
+checks.deterministic_replay_identical,True
+exploratory_not_predeclared_tail.note,"Exploratory, not in the frozen protocol: the same comparison restricted to vectors with low expertise at onset."
+exploratory_not_predeclared_tail.E_ratio<0.7.n,920
+exploratory_not_predeclared_tail.E_ratio<0.7.median_ratio_reset_to_D,0.9439378172646872
+exploratory_not_predeclared_tail.E_ratio<0.7.median_reduction_share,0.05606218273531283
+exploratory_not_predeclared_tail.E_ratio<0.5.n,416
+exploratory_not_predeclared_tail.E_ratio<0.5.median_ratio_reset_to_D,0.9228780997758523
+exploratory_not_predeclared_tail.E_ratio<0.5.median_reduction_share,0.07712190022414767
+exploratory_not_predeclared_tail.all.n,5000
+exploratory_not_predeclared_tail.all.median_ratio_reset_to_D,0.9923859017418699
+exploratory_not_predeclared_tail.all.median_reduction_share,0.0076140982581300864

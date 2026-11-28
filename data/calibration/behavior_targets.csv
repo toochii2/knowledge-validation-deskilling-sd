@@ -1,0 +1,3 @@
+target,value,source,role
+six_month_average_decline,0.150408812,10.1093/pnasnexus/pgae400 Table 1 coefficient -0.163,fit
+month_six_decline_approx,0.25,10.1093/pnasnexus/pgae400 event study,shape check not independent

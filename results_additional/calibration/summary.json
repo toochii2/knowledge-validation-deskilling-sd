@@ -1,0 +1,197 @@
+{
+  "n_vectors": 5000,
+  "seed": 20261122,
+  "status": "exploratory component calibration; no target organization observations",
+  "behavior": {
+    "fit_vectors": 512,
+    "fit_target": 0.15040881158540975,
+    "month6_check": 0.25,
+    "scale": 1.1737721041176667,
+    "before_average": 0.12815042471955412,
+    "before_month6": 0.1861761126050459,
+    "fit_average": 0.15040881158733246,
+    "fit_month6": 0.2184884347514333,
+    "new_vector_average": 0.15110036692854092,
+    "new_vector_month6": 0.21771671574499893,
+    "new_vector_month6_error": -0.03228328425500107
+  },
+  "arms": {
+    "GPT_models": {
+      "eps0_p05_p50_p95": [
+        0.04459606135356583,
+        0.07737708594428086,
+        0.2901128872897667
+      ],
+      "eps0_mean": 0.13438331972729606,
+      "eps0_above_original_max": 0.0,
+      "eps0_above_model_clip": 0.0,
+      "x_hum_p05_p50_p95": [
+        0.13039033153684465,
+        0.45774737418646316,
+        0.78524003914925
+      ],
+      "x_hum_above_original_max": 0.1672,
+      "x_hum_clipped_at_one": 0.0,
+      "task_holdout": {
+        "mae": 0.13807147266506659,
+        "prior_mae": 0.10899023475404145,
+        "n_cells": 6
+      },
+      "scenarios": {
+        "A_weak": {
+          "divergence": 0.0546,
+          "below_half": 0.1366,
+          "median_expertise_loss": 0.0921554965543867,
+          "p90_expertise_loss": 0.6070490615403267,
+          "median_quality_ratio": 0.8764656530011079,
+          "median_net": 0.337569192396303,
+          "median_harm": 0.20297190898821685,
+          "floor_hits": 0
+        },
+        "B_strict": {
+          "divergence": 0.0464,
+          "below_half": 0.0734,
+          "median_expertise_loss": 0.07805300924043068,
+          "p90_expertise_loss": 0.41935973419513545,
+          "median_quality_ratio": 0.9118692061280416,
+          "median_net": 0.42682884457652853,
+          "median_harm": 0.10923433652352833,
+          "floor_hits": 0
+        },
+        "C_risk": {
+          "divergence": 0.0614,
+          "below_half": 0.1174,
+          "median_expertise_loss": 0.10242108460694199,
+          "p90_expertise_loss": 0.5417727280517076,
+          "median_quality_ratio": 0.908250524208096,
+          "median_net": 0.4214312320569657,
+          "median_harm": 0.13114437088752634,
+          "floor_hits": 0
+        },
+        "D_adaptive": {
+          "divergence": 0.403,
+          "below_half": 0.0954,
+          "median_expertise_loss": 0.09178612945185266,
+          "p90_expertise_loss": 0.48824892220124033,
+          "median_quality_ratio": 1.0069558592771393,
+          "median_net": 0.457654912709203,
+          "median_harm": 0.1175957145524725,
+          "floor_hits": 0
+        },
+        "E_adaptive_expertise": {
+          "divergence": 0.3732,
+          "below_half": 0.074,
+          "median_expertise_loss": 0.08074204156703751,
+          "p90_expertise_loss": 0.42626772712886685,
+          "median_quality_ratio": 1.006486523034639,
+          "median_net": 0.45715893715012756,
+          "median_harm": 0.11476695016801347,
+          "floor_hits": 0
+        }
+      },
+      "winner_share_A_to_D": {
+        "A_weak": 0.046,
+        "B_strict": 0.105,
+        "C_risk": 0.0352,
+        "D_adaptive": 0.8138
+      },
+      "E_minus_D_median_expertise": 0.008206539653682732
+    },
+    "all_six_models": {
+      "eps0_p05_p50_p95": [
+        0.05175070124291832,
+        0.35006390841642937,
+        0.9431556185512262
+      ],
+      "eps0_mean": 0.42520007241596275,
+      "eps0_above_original_max": 0.5002,
+      "eps0_above_model_clip": 0.0314,
+      "x_hum_p05_p50_p95": [
+        0.13039033153684465,
+        0.45774737418646316,
+        0.78524003914925
+      ],
+      "x_hum_above_original_max": 0.1672,
+      "x_hum_clipped_at_one": 0.0,
+      "task_holdout": {
+        "mae": 0.26099840608411,
+        "prior_mae": 0.2936136154677078,
+        "n_cells": 18
+      },
+      "scenarios": {
+        "A_weak": {
+          "divergence": 0.0188,
+          "below_half": 0.0726,
+          "median_expertise_loss": 0.04123524473435697,
+          "p90_expertise_loss": 0.40639270634291386,
+          "median_quality_ratio": 0.7955481220146248,
+          "median_net": 0.10688217496179683,
+          "median_harm": 0.3452243364312034,
+          "floor_hits": 0
+        },
+        "B_strict": {
+          "divergence": 0.0158,
+          "below_half": 0.0448,
+          "median_expertise_loss": 0.057622058964380884,
+          "p90_expertise_loss": 0.33453715963051994,
+          "median_quality_ratio": 0.8666341520883407,
+          "median_net": 0.303737443532321,
+          "median_harm": 0.19238285704611657,
+          "floor_hits": 0
+        },
+        "C_risk": {
+          "divergence": 0.0216,
+          "below_half": 0.0702,
+          "median_expertise_loss": 0.06713316114806367,
+          "p90_expertise_loss": 0.40891103794368777,
+          "median_quality_ratio": 0.8542130315824447,
+          "median_net": 0.27229596557694147,
+          "median_harm": 0.22531388307984837,
+          "floor_hits": 0
+        },
+        "D_adaptive": {
+          "divergence": 0.2024,
+          "below_half": 0.0562,
+          "median_expertise_loss": 0.06500908358911606,
+          "p90_expertise_loss": 0.3628806353880782,
+          "median_quality_ratio": 0.9518460911558819,
+          "median_net": 0.33649377840096156,
+          "median_harm": 0.19756858115216835,
+          "floor_hits": 0
+        },
+        "E_adaptive_expertise": {
+          "divergence": 0.1876,
+          "below_half": 0.0418,
+          "median_expertise_loss": 0.057987672929713796,
+          "p90_expertise_loss": 0.3133921215332638,
+          "median_quality_ratio": 0.9525876416120761,
+          "median_net": 0.3386524914755633,
+          "median_harm": 0.19290511720435932,
+          "floor_hits": 0
+        }
+      },
+      "winner_share_A_to_D": {
+        "A_weak": 0.015,
+        "B_strict": 0.1794,
+        "C_risk": 0.03,
+        "D_adaptive": 0.7756
+      },
+      "E_minus_D_median_expertise": 0.005603500629126124
+    }
+  },
+  "original_D": {
+    "divergence": 0.3492,
+    "below_half": 0.0832,
+    "median_expertise_loss": 0.08545981799609159,
+    "p90_expertise_loss": 0.4523186054205817,
+    "median_quality_ratio": 0.9919270796403397,
+    "median_net": 0.434655193285694,
+    "median_harm": 0.1360596991239271
+  },
+  "original_winner_share_A_to_D": {
+    "A_weak": 0.0192,
+    "B_strict": 0.1212,
+    "C_risk": 0.0224,
+    "D_adaptive": 0.8372
+  }
+}

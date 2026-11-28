@@ -1,0 +1,202 @@
+quantity,value
+n_runs,1000
+base_win_share.A_weak,0.02
+base_win_share.B_strict,0.121
+base_win_share.C_risk,0.021
+base_win_share.D_adaptive,0.838
+base_modes.growth,0.007
+base_modes.overshoot and decline,0.71
+base_modes.decline,0.006
+base_modes.oscillation,0.277
+knockouts.Expertise erosion (L20).win_share.A_weak,0.02
+knockouts.Expertise erosion (L20).win_share.B_strict,0.122
+knockouts.Expertise erosion (L20).win_share.C_risk,0.028
+knockouts.Expertise erosion (L20).win_share.D_adaptive,0.83
+knockouts.Expertise erosion (L20).delta_D_win_share,-0.008000000000000007
+knockouts.Expertise erosion (L20).winner_changed_share,0.036
+knockouts.Expertise erosion (L20).D_median_net_change,0.009167339265431451
+knockouts.Expertise erosion (L20).usage_mode_changed_share,0.019
+knockouts.Expertise erosion (L20).modes.growth,0.014
+knockouts.Expertise erosion (L20).modes.overshoot and decline,0.709
+knockouts.Expertise erosion (L20).modes.decline,0.006
+knockouts.Expertise erosion (L20).modes.oscillation,0.271
+knockouts.Complacency via validator reliance (L40).win_share.A_weak,0.018
+knockouts.Complacency via validator reliance (L40).win_share.B_strict,0.122
+knockouts.Complacency via validator reliance (L40).win_share.C_risk,0.037
+knockouts.Complacency via validator reliance (L40).win_share.D_adaptive,0.823
+knockouts.Complacency via validator reliance (L40).delta_D_win_share,-0.015000000000000013
+knockouts.Complacency via validator reliance (L40).winner_changed_share,0.037
+knockouts.Complacency via validator reliance (L40).D_median_net_change,0.01169987058618982
+knockouts.Complacency via validator reliance (L40).usage_mode_changed_share,0.023
+knockouts.Complacency via validator reliance (L40).modes.growth,0.011
+knockouts.Complacency via validator reliance (L40).modes.overshoot and decline,0.697
+knockouts.Complacency via validator reliance (L40).modes.decline,0.006
+knockouts.Complacency via validator reliance (L40).modes.oscillation,0.286
+knockouts.Low-prevalence vigilance (L12).win_share.A_weak,0.016
+knockouts.Low-prevalence vigilance (L12).win_share.B_strict,0.127
+knockouts.Low-prevalence vigilance (L12).win_share.C_risk,0.027
+knockouts.Low-prevalence vigilance (L12).win_share.D_adaptive,0.83
+knockouts.Low-prevalence vigilance (L12).delta_D_win_share,-0.008000000000000007
+knockouts.Low-prevalence vigilance (L12).winner_changed_share,0.017
+knockouts.Low-prevalence vigilance (L12).D_median_net_change,0.004071279570258046
+knockouts.Low-prevalence vigilance (L12).usage_mode_changed_share,0.011
+knockouts.Low-prevalence vigilance (L12).modes.growth,0.007
+knockouts.Low-prevalence vigilance (L12).modes.overshoot and decline,0.701
+knockouts.Low-prevalence vigilance (L12).modes.decline,0.006
+knockouts.Low-prevalence vigilance (L12).modes.oscillation,0.286
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).win_share.A_weak",0.02
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).win_share.B_strict",0.094
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).win_share.C_risk",0.012
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).win_share.D_adaptive",0.874
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).delta_D_win_share",0.03600000000000003
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).winner_changed_share",0.039
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).D_median_net_change",0.011760533070583112
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).usage_mode_changed_share",0.057
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).modes.growth",0.007
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).modes.overshoot and decline",0.659
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).modes.decline",0.012
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).modes.oscillation",0.322
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).win_share.A_weak",0.023
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).win_share.B_strict",0.081
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).win_share.C_risk",0.004
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).win_share.D_adaptive",0.892
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).delta_D_win_share",0.05400000000000005
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).winner_changed_share",0.092
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).D_median_net_change",0.04165614760862979
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).usage_mode_changed_share",0.223
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).modes.growth",0.048
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).modes.overshoot and decline",0.538
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).modes.decline",0.005
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).modes.oscillation",0.409
+knockouts.Trust and reuse: trust frozen (L18).win_share.A_weak,0.02
+knockouts.Trust and reuse: trust frozen (L18).win_share.B_strict,0.048
+knockouts.Trust and reuse: trust frozen (L18).win_share.C_risk,0.014
+knockouts.Trust and reuse: trust frozen (L18).win_share.D_adaptive,0.918
+knockouts.Trust and reuse: trust frozen (L18).delta_D_win_share,0.08000000000000007
+knockouts.Trust and reuse: trust frozen (L18).winner_changed_share,0.098
+knockouts.Trust and reuse: trust frozen (L18).D_median_net_change,0.00639921267926008
+knockouts.Trust and reuse: trust frozen (L18).usage_mode_changed_share,0.093
+knockouts.Trust and reuse: trust frozen (L18).modes.growth,0.056
+knockouts.Trust and reuse: trust frozen (L18).modes.overshoot and decline,0.67
+knockouts.Trust and reuse: trust frozen (L18).modes.decline,0.006
+knockouts.Trust and reuse: trust frozen (L18).modes.oscillation,0.268
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).win_share.A_weak,0.03
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).win_share.B_strict,0.308
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).win_share.C_risk,0.32
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).win_share.D_adaptive,0.342
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).delta_D_win_share,-0.49599999999999994
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).winner_changed_share,0.581
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).D_median_net_change,-0.10948103627087358
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).usage_mode_changed_share,0.327
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).modes.growth,0.057
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).modes.overshoot and decline,0.943
+knockouts.Error correction by user flags (L27).win_share.A_weak,0.018
+knockouts.Error correction by user flags (L27).win_share.B_strict,0.306
+knockouts.Error correction by user flags (L27).win_share.C_risk,0.025
+knockouts.Error correction by user flags (L27).win_share.D_adaptive,0.651
+knockouts.Error correction by user flags (L27).delta_D_win_share,-0.18699999999999994
+knockouts.Error correction by user flags (L27).winner_changed_share,0.221
+knockouts.Error correction by user flags (L27).D_median_net_change,-0.04213081108473171
+knockouts.Error correction by user flags (L27).usage_mode_changed_share,0.199
+knockouts.Error correction by user flags (L27).modes.growth,0.017
+knockouts.Error correction by user flags (L27).modes.overshoot and decline,0.575
+knockouts.Error correction by user flags (L27).modes.decline,0.005
+knockouts.Error correction by user flags (L27).modes.oscillation,0.403
+knockouts.Synthetic contamination via retrieval (L36).win_share.A_weak,0.137
+knockouts.Synthetic contamination via retrieval (L36).win_share.B_strict,0.094
+knockouts.Synthetic contamination via retrieval (L36).win_share.C_risk,0.031
+knockouts.Synthetic contamination via retrieval (L36).win_share.D_adaptive,0.738
+knockouts.Synthetic contamination via retrieval (L36).delta_D_win_share,-0.09999999999999998
+knockouts.Synthetic contamination via retrieval (L36).winner_changed_share,0.177
+knockouts.Synthetic contamination via retrieval (L36).D_median_net_change,0.031979875541604974
+knockouts.Synthetic contamination via retrieval (L36).usage_mode_changed_share,0.042
+knockouts.Synthetic contamination via retrieval (L36).modes.growth,0.018
+knockouts.Synthetic contamination via retrieval (L36).modes.overshoot and decline,0.674
+knockouts.Synthetic contamination via retrieval (L36).modes.decline,0.006
+knockouts.Synthetic contamination via retrieval (L36).modes.oscillation,0.302
+knockouts.Human displacement (L35).win_share.A_weak,0.023
+knockouts.Human displacement (L35).win_share.B_strict,0.116
+knockouts.Human displacement (L35).win_share.C_risk,0.027
+knockouts.Human displacement (L35).win_share.D_adaptive,0.834
+knockouts.Human displacement (L35).delta_D_win_share,-0.0040000000000000036
+knockouts.Human displacement (L35).winner_changed_share,0.019
+knockouts.Human displacement (L35).D_median_net_change,0.005486703735681997
+knockouts.Human displacement (L35).usage_mode_changed_share,0.014
+knockouts.Human displacement (L35).modes.growth,0.008
+knockouts.Human displacement (L35).modes.overshoot and decline,0.718
+knockouts.Human displacement (L35).modes.decline,0.006
+knockouts.Human displacement (L35).modes.oscillation,0.268
+knockouts.Use-driven reliance (N03).win_share.A_weak,0.021
+knockouts.Use-driven reliance (N03).win_share.B_strict,0.127
+knockouts.Use-driven reliance (N03).win_share.C_risk,0.024
+knockouts.Use-driven reliance (N03).win_share.D_adaptive,0.828
+knockouts.Use-driven reliance (N03).delta_D_win_share,-0.010000000000000009
+knockouts.Use-driven reliance (N03).winner_changed_share,0.013
+knockouts.Use-driven reliance (N03).D_median_net_change,0.004251489455179058
+knockouts.Use-driven reliance (N03).usage_mode_changed_share,0.016
+knockouts.Use-driven reliance (N03).modes.growth,0.011
+knockouts.Use-driven reliance (N03).modes.overshoot and decline,0.712
+knockouts.Use-driven reliance (N03).modes.decline,0.006
+knockouts.Use-driven reliance (N03).modes.oscillation,0.271
+knockouts.Obsolescence (L31).win_share.A_weak,0.057
+knockouts.Obsolescence (L31).win_share.B_strict,0.367
+knockouts.Obsolescence (L31).win_share.C_risk,0.105
+knockouts.Obsolescence (L31).win_share.D_adaptive,0.471
+knockouts.Obsolescence (L31).delta_D_win_share,-0.367
+knockouts.Obsolescence (L31).winner_changed_share,0.433
+knockouts.Obsolescence (L31).D_median_net_change,0.07712895111649454
+knockouts.Obsolescence (L31).usage_mode_changed_share,0.268
+knockouts.Obsolescence (L31).modes.growth,0.044
+knockouts.Obsolescence (L31).modes.overshoot and decline,0.633
+knockouts.Obsolescence (L31).modes.oscillation,0.323
+knockouts.Deskilled detection (L21).win_share.A_weak,0.02
+knockouts.Deskilled detection (L21).win_share.B_strict,0.132
+knockouts.Deskilled detection (L21).win_share.C_risk,0.027
+knockouts.Deskilled detection (L21).win_share.D_adaptive,0.821
+knockouts.Deskilled detection (L21).delta_D_win_share,-0.017000000000000015
+knockouts.Deskilled detection (L21).winner_changed_share,0.024
+knockouts.Deskilled detection (L21).D_median_net_change,0.0034922949731064357
+knockouts.Deskilled detection (L21).usage_mode_changed_share,0.005
+knockouts.Deskilled detection (L21).modes.growth,0.007
+knockouts.Deskilled detection (L21).modes.overshoot and decline,0.711
+knockouts.Deskilled detection (L21).modes.decline,0.006
+knockouts.Deskilled detection (L21).modes.oscillation,0.276
+knockouts.Deskilled updating (L24).win_share.A_weak,0.021
+knockouts.Deskilled updating (L24).win_share.B_strict,0.111
+knockouts.Deskilled updating (L24).win_share.C_risk,0.022
+knockouts.Deskilled updating (L24).win_share.D_adaptive,0.846
+knockouts.Deskilled updating (L24).delta_D_win_share,0.008000000000000007
+knockouts.Deskilled updating (L24).winner_changed_share,0.011
+knockouts.Deskilled updating (L24).D_median_net_change,0.003671402437477711
+knockouts.Deskilled updating (L24).usage_mode_changed_share,0.002
+knockouts.Deskilled updating (L24).modes.growth,0.009
+knockouts.Deskilled updating (L24).modes.overshoot and decline,0.708
+knockouts.Deskilled updating (L24).modes.decline,0.006
+knockouts.Deskilled updating (L24).modes.oscillation,0.277
+knockouts.Deskilled routing (L23).win_share.A_weak,0.019
+knockouts.Deskilled routing (L23).win_share.B_strict,0.122
+knockouts.Deskilled routing (L23).win_share.C_risk,0.023
+knockouts.Deskilled routing (L23).win_share.D_adaptive,0.836
+knockouts.Deskilled routing (L23).delta_D_win_share,-0.0020000000000000018
+knockouts.Deskilled routing (L23).winner_changed_share,0.004
+knockouts.Deskilled routing (L23).D_median_net_change,0.0011014984625957736
+knockouts.Deskilled routing (L23).usage_mode_changed_share,0.008
+knockouts.Deskilled routing (L23).modes.growth,0.009
+knockouts.Deskilled routing (L23).modes.overshoot and decline,0.71
+knockouts.Deskilled routing (L23).modes.decline,0.006
+knockouts.Deskilled routing (L23).modes.oscillation,0.275
+dominance_ranking[0],Validation bottleneck: waits do not reduce usefulness (L38)
+dominance_ranking[1],Obsolescence (L31)
+dominance_ranking[2],Error correction by user flags (L27)
+dominance_ranking[3],Synthetic contamination via retrieval (L36)
+dominance_ranking[4],Trust and reuse: trust frozen (L18)
+dominance_ranking[5],"Rework drag: triage and fixes cost no hours (L29, L30)"
+dominance_ranking[6],"Firefighting: corner cutting under pressure (L06, L08)"
+dominance_ranking[7],Complacency via validator reliance (L40)
+dominance_ranking[8],Expertise erosion (L20)
+dominance_ranking[9],Deskilled detection (L21)
+dominance_ranking[10],Human displacement (L35)
+dominance_ranking[11],Low-prevalence vigilance (L12)
+dominance_ranking[12],Use-driven reliance (N03)
+dominance_ranking[13],Deskilled updating (L24)
+dominance_ranking[14],Deskilled routing (L23)

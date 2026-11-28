@@ -1,0 +1,394 @@
+quantity,value
+n_vectors,5000
+thresholds.Q_ratio_acceptable,0.95
+thresholds.E_ratio_retained,0.9
+matches_saved_paper_runs,True
+launch_quality_Q0.p10,0.7983841366639528
+launch_quality_Q0.p50,0.8290533716415158
+launch_quality_Q0.p90,0.8617218508511745
+scenarios.A_weak.Q_ratio.p10,0.7725505622944552
+scenarios.A_weak.Q_ratio.p50,0.8534804442349174
+scenarios.A_weak.Q_ratio.p90,0.9213087863837117
+scenarios.A_weak.E_ratio.p10,0.4548961206570381
+scenarios.A_weak.E_ratio.p50,0.9243583458222198
+scenarios.A_weak.E_ratio.p90,0.9926541244552386
+scenarios.A_weak.detection_multiplier.p10,0.6938843829630478
+scenarios.A_weak.detection_multiplier.p50,0.9693007885424086
+scenarios.A_weak.detection_multiplier.p90,0.998175646080711
+scenarios.A_weak.spearman_Q_E,0.09438398998335959
+scenarios.A_weak.primary.acceptable_retained.share,0.0112
+scenarios.A_weak.primary.acceptable_retained.k,56
+scenarios.A_weak.primary.acceptable_retained.n,5000
+scenarios.A_weak.primary.acceptable_retained.wilson95_mc[0],0.008635351796585613
+scenarios.A_weak.primary.acceptable_retained.wilson95_mc[1],0.014515181185913273
+scenarios.A_weak.primary.acceptable_declined (divergence).share,0.0234
+scenarios.A_weak.primary.acceptable_declined (divergence).k,117
+scenarios.A_weak.primary.acceptable_declined (divergence).n,5000
+scenarios.A_weak.primary.acceptable_declined (divergence).wilson95_mc[0],0.01956133244721663
+scenarios.A_weak.primary.acceptable_declined (divergence).wilson95_mc[1],0.027970467919925298
+scenarios.A_weak.primary.unacceptable_retained.share,0.558
+scenarios.A_weak.primary.unacceptable_retained.k,2790
+scenarios.A_weak.primary.unacceptable_retained.n,5000
+scenarios.A_weak.primary.unacceptable_retained.wilson95_mc[0],0.54419495302131
+scenarios.A_weak.primary.unacceptable_retained.wilson95_mc[1],0.5717159902827308
+scenarios.A_weak.primary.unacceptable_declined.share,0.4074
+scenarios.A_weak.primary.unacceptable_declined.k,2037
+scenarios.A_weak.primary.unacceptable_declined.n,5000
+scenarios.A_weak.primary.unacceptable_declined.wilson95_mc[0],0.393856596345751
+scenarios.A_weak.primary.unacceptable_declined.wilson95_mc[1],0.421085587275729
+scenarios.A_weak.sensitivity.Q>=0.95|E>=0.9,0.0234
+scenarios.A_weak.sensitivity.Q>=0.95|E>=0.8,0.0172
+scenarios.A_weak.sensitivity.Q>=0.95|E>=0.95,0.0294
+scenarios.A_weak.sensitivity.Q>=0.9|E>=0.9,0.094
+scenarios.A_weak.sensitivity.Q>=0.9|E>=0.8,0.0618
+scenarios.A_weak.sensitivity.Q>=0.9|E>=0.95,0.1266
+scenarios.A_weak.sensitivity.Q>=1.0|E>=0.9,0.0006
+scenarios.A_weak.sensitivity.Q>=1.0|E>=0.8,0.0006
+scenarios.A_weak.sensitivity.Q>=1.0|E>=0.95,0.0006
+scenarios.A_weak.value_ratio_to_A.p10,1.0
+scenarios.A_weak.value_ratio_to_A.p50,1.0
+scenarios.A_weak.value_ratio_to_A.p90,1.0
+scenarios.B_strict.Q_ratio.p10,0.8416965464184711
+scenarios.B_strict.Q_ratio.p50,0.8997008558000947
+scenarios.B_strict.Q_ratio.p90,0.9418022860927938
+scenarios.B_strict.E_ratio.p10,0.6022400018572789
+scenarios.B_strict.E_ratio.p50,0.927215187134014
+scenarios.B_strict.E_ratio.p90,0.9892064334814195
+scenarios.B_strict.detection_multiplier.p10,0.7850615522430596
+scenarios.B_strict.detection_multiplier.p50,0.9695881834703499
+scenarios.B_strict.detection_multiplier.p90,0.9973555116707137
+scenarios.B_strict.spearman_Q_E,0.19061780528871217
+scenarios.B_strict.primary.acceptable_retained.share,0.033
+scenarios.B_strict.primary.acceptable_retained.k,165
+scenarios.B_strict.primary.acceptable_retained.n,5000
+scenarios.B_strict.primary.acceptable_retained.wilson95_mc[0],0.028395911697294635
+scenarios.B_strict.primary.acceptable_retained.wilson95_mc[1],0.03832114825120575
+scenarios.B_strict.primary.acceptable_declined (divergence).share,0.029
+scenarios.B_strict.primary.acceptable_declined (divergence).k,145
+scenarios.B_strict.primary.acceptable_declined (divergence).n,5000
+scenarios.B_strict.primary.acceptable_declined (divergence).wilson95_mc[0],0.024697989831337426
+scenarios.B_strict.primary.acceptable_declined (divergence).wilson95_mc[1],0.0340252119582636
+scenarios.B_strict.primary.unacceptable_retained.share,0.5532
+scenarios.B_strict.primary.unacceptable_retained.k,2766
+scenarios.B_strict.primary.unacceptable_retained.n,5000
+scenarios.B_strict.primary.unacceptable_retained.wilson95_mc[0],0.5393837677595921
+scenarios.B_strict.primary.unacceptable_retained.wilson95_mc[1],0.5669345457537693
+scenarios.B_strict.primary.unacceptable_declined.share,0.3848
+scenarios.B_strict.primary.unacceptable_declined.k,1924
+scenarios.B_strict.primary.unacceptable_declined.n,5000
+scenarios.B_strict.primary.unacceptable_declined.wilson95_mc[0],0.37140690776583335
+scenarios.B_strict.primary.unacceptable_declined.wilson95_mc[1],0.3983699772578653
+scenarios.B_strict.sensitivity.Q>=0.95|E>=0.9,0.029
+scenarios.B_strict.sensitivity.Q>=0.95|E>=0.8,0.015
+scenarios.B_strict.sensitivity.Q>=0.95|E>=0.95,0.0414
+scenarios.B_strict.sensitivity.Q>=0.9|E>=0.9,0.1726
+scenarios.B_strict.sensitivity.Q>=0.9|E>=0.8,0.086
+scenarios.B_strict.sensitivity.Q>=0.9|E>=0.95,0.2712
+scenarios.B_strict.sensitivity.Q>=1.0|E>=0.9,0.0008
+scenarios.B_strict.sensitivity.Q>=1.0|E>=0.8,0.0004
+scenarios.B_strict.sensitivity.Q>=1.0|E>=0.95,0.001
+scenarios.B_strict.value_ratio_to_A.p10,0.9145211905050374
+scenarios.B_strict.value_ratio_to_A.p50,1.0146810598534395
+scenarios.B_strict.value_ratio_to_A.p90,1.0938754109009123
+scenarios.C_risk.Q_ratio.p10,0.8279845283232075
+scenarios.C_risk.Q_ratio.p50,0.8936256618763349
+scenarios.C_risk.Q_ratio.p90,0.9423587635420867
+scenarios.C_risk.E_ratio.p10,0.4900882010132259
+scenarios.C_risk.E_ratio.p50,0.9059645915983927
+scenarios.C_risk.E_ratio.p90,0.9864392485116843
+scenarios.C_risk.detection_multiplier.p10,0.711373286491804
+scenarios.C_risk.detection_multiplier.p50,0.9606322993906278
+scenarios.C_risk.detection_multiplier.p90,0.9967704956459148
+scenarios.C_risk.spearman_Q_E,0.2274056957522278
+scenarios.C_risk.primary.acceptable_retained.share,0.0322
+scenarios.C_risk.primary.acceptable_retained.k,161
+scenarios.C_risk.primary.acceptable_retained.n,5000
+scenarios.C_risk.primary.acceptable_retained.wilson95_mc[0],0.027654668483965132
+scenarios.C_risk.primary.acceptable_retained.wilson95_mc[1],0.037463619832755375
+scenarios.C_risk.primary.acceptable_declined (divergence).share,0.037
+scenarios.C_risk.primary.acceptable_declined (divergence).k,185
+scenarios.C_risk.primary.acceptable_declined (divergence).n,5000
+scenarios.C_risk.primary.acceptable_declined (divergence).wilson95_mc[0],0.032113193925819086
+scenarios.C_risk.primary.acceptable_declined (divergence).wilson95_mc[1],0.04259772418158064
+scenarios.C_risk.primary.unacceptable_retained.share,0.483
+scenarios.C_risk.primary.unacceptable_retained.k,2415
+scenarios.C_risk.primary.unacceptable_retained.n,5000
+scenarios.C_risk.primary.unacceptable_retained.wilson95_mc[0],0.469167083381003
+scenarios.C_risk.primary.unacceptable_retained.wilson95_mc[1],0.49685901944367483
+scenarios.C_risk.primary.unacceptable_declined.share,0.4478
+scenarios.C_risk.primary.unacceptable_declined.k,2239
+scenarios.C_risk.primary.unacceptable_declined.n,5000
+scenarios.C_risk.primary.unacceptable_declined.wilson95_mc[0],0.43406175200653385
+scenarios.C_risk.primary.unacceptable_declined.wilson95_mc[1],0.4616183990198296
+scenarios.C_risk.sensitivity.Q>=0.95|E>=0.9,0.037
+scenarios.C_risk.sensitivity.Q>=0.95|E>=0.8,0.0226
+scenarios.C_risk.sensitivity.Q>=0.95|E>=0.95,0.05
+scenarios.C_risk.sensitivity.Q>=0.9|E>=0.9,0.181
+scenarios.C_risk.sensitivity.Q>=0.9|E>=0.8,0.1036
+scenarios.C_risk.sensitivity.Q>=0.9|E>=0.95,0.2654
+scenarios.C_risk.sensitivity.Q>=1.0|E>=0.9,0.0008
+scenarios.C_risk.sensitivity.Q>=1.0|E>=0.8,0.0008
+scenarios.C_risk.sensitivity.Q>=1.0|E>=0.95,0.0008
+scenarios.C_risk.value_ratio_to_A.p10,0.9652089268436047
+scenarios.C_risk.value_ratio_to_A.p50,1.0398167272089416
+scenarios.C_risk.value_ratio_to_A.p90,1.0999398586292664
+scenarios.D_adaptive.Q_ratio.p10,0.9259545394956805
+scenarios.D_adaptive.Q_ratio.p50,0.9919270796403398
+scenarios.D_adaptive.Q_ratio.p90,1.0495187693416823
+scenarios.D_adaptive.E_ratio.p10,0.5476813945794187
+scenarios.D_adaptive.E_ratio.p50,0.9145401820039084
+scenarios.D_adaptive.E_ratio.p90,0.9885256904964446
+scenarios.D_adaptive.detection_multiplier.p10,0.7378420041131509
+scenarios.D_adaptive.detection_multiplier.p50,0.9653894057499757
+scenarios.D_adaptive.detection_multiplier.p90,0.997118586390501
+scenarios.D_adaptive.spearman_Q_E,0.0286827900433116
+scenarios.D_adaptive.primary.acceptable_retained.share,0.4502
+scenarios.D_adaptive.primary.acceptable_retained.k,2251
+scenarios.D_adaptive.primary.acceptable_retained.n,5000
+scenarios.D_adaptive.primary.acceptable_retained.wilson95_mc[0],0.4364530962294273
+scenarios.D_adaptive.primary.acceptable_retained.wilson95_mc[1],0.46402336969227587
+scenarios.D_adaptive.primary.acceptable_declined (divergence).share,0.3492
+scenarios.D_adaptive.primary.acceptable_declined (divergence).k,1746
+scenarios.D_adaptive.primary.acceptable_declined (divergence).n,5000
+scenarios.D_adaptive.primary.acceptable_declined (divergence).wilson95_mc[0],0.33610641099226135
+scenarios.D_adaptive.primary.acceptable_declined (divergence).wilson95_mc[1],0.36252513641723305
+scenarios.D_adaptive.primary.unacceptable_retained.share,0.0946
+scenarios.D_adaptive.primary.unacceptable_retained.k,473
+scenarios.D_adaptive.primary.unacceptable_retained.n,5000
+scenarios.D_adaptive.primary.unacceptable_retained.wilson95_mc[0],0.08679621468358349
+scenarios.D_adaptive.primary.unacceptable_retained.wilson95_mc[1],0.10302626091196694
+scenarios.D_adaptive.primary.unacceptable_declined.share,0.106
+scenarios.D_adaptive.primary.unacceptable_declined.k,530
+scenarios.D_adaptive.primary.unacceptable_declined.n,5000
+scenarios.D_adaptive.primary.unacceptable_declined.wilson95_mc[0],0.09776757639871961
+scenarios.D_adaptive.primary.unacceptable_declined.wilson95_mc[1],0.11483739494969397
+scenarios.D_adaptive.sensitivity.Q>=0.95|E>=0.9,0.3492
+scenarios.D_adaptive.sensitivity.Q>=0.95|E>=0.8,0.2044
+scenarios.D_adaptive.sensitivity.Q>=0.95|E>=0.95,0.4956
+scenarios.D_adaptive.sensitivity.Q>=0.9|E>=0.9,0.4252
+scenarios.D_adaptive.sensitivity.Q>=0.9|E>=0.8,0.2524
+scenarios.D_adaptive.sensitivity.Q>=0.9|E>=0.95,0.5972
+scenarios.D_adaptive.sensitivity.Q>=1.0|E>=0.9,0.1988
+scenarios.D_adaptive.sensitivity.Q>=1.0|E>=0.8,0.1124
+scenarios.D_adaptive.sensitivity.Q>=1.0|E>=0.95,0.28
+scenarios.D_adaptive.value_ratio_to_A.p10,0.9829444035368812
+scenarios.D_adaptive.value_ratio_to_A.p50,1.0836721863403442
+scenarios.D_adaptive.value_ratio_to_A.p90,1.1976257900615586
+scenarios.E_adaptive_expertise.Q_ratio.p10,0.9268891321607163
+scenarios.E_adaptive_expertise.Q_ratio.p50,0.9920396768884496
+scenarios.E_adaptive_expertise.Q_ratio.p90,1.0484672038657266
+scenarios.E_adaptive_expertise.E_ratio.p10,0.6023680423880817
+scenarios.E_adaptive_expertise.E_ratio.p50,0.9246766083562445
+scenarios.E_adaptive_expertise.E_ratio.p90,0.9896479513751988
+scenarios.E_adaptive_expertise.detection_multiplier.p10,0.7725307694877536
+scenarios.E_adaptive_expertise.detection_multiplier.p50,0.9690743332955684
+scenarios.E_adaptive_expertise.detection_multiplier.p90,0.9973891513977164
+scenarios.E_adaptive_expertise.spearman_Q_E,0.018537092517483696
+scenarios.E_adaptive_expertise.primary.acceptable_retained.share,0.4778
+scenarios.E_adaptive_expertise.primary.acceptable_retained.k,2389
+scenarios.E_adaptive_expertise.primary.acceptable_retained.n,5000
+scenarios.E_adaptive_expertise.primary.acceptable_retained.wilson95_mc[0],0.46397672364314396
+scenarios.E_adaptive_expertise.primary.acceptable_retained.wilson95_mc[1],0.49165736357496476
+scenarios.E_adaptive_expertise.primary.acceptable_declined (divergence).share,0.3254
+scenarios.E_adaptive_expertise.primary.acceptable_declined (divergence).k,1627
+scenarios.E_adaptive_expertise.primary.acceptable_declined (divergence).n,5000
+scenarios.E_adaptive_expertise.primary.acceptable_declined (divergence).wilson95_mc[0],0.31255151408918225
+scenarios.E_adaptive_expertise.primary.acceptable_declined (divergence).wilson95_mc[1],0.33851657727486106
+scenarios.E_adaptive_expertise.primary.unacceptable_retained.share,0.1008
+scenarios.E_adaptive_expertise.primary.unacceptable_retained.k,504
+scenarios.E_adaptive_expertise.primary.unacceptable_retained.n,5000
+scenarios.E_adaptive_expertise.primary.unacceptable_retained.wilson95_mc[0],0.09275899339903543
+scenarios.E_adaptive_expertise.primary.unacceptable_retained.wilson95_mc[1],0.10945396234280899
+scenarios.E_adaptive_expertise.primary.unacceptable_declined.share,0.096
+scenarios.E_adaptive_expertise.primary.unacceptable_declined.k,480
+scenarios.E_adaptive_expertise.primary.unacceptable_declined.n,5000
+scenarios.E_adaptive_expertise.primary.unacceptable_declined.wilson95_mc[0],0.08814175472603819
+scenarios.E_adaptive_expertise.primary.unacceptable_declined.wilson95_mc[1],0.10447857122512702
+scenarios.E_adaptive_expertise.sensitivity.Q>=0.95|E>=0.9,0.3254
+scenarios.E_adaptive_expertise.sensitivity.Q>=0.95|E>=0.8,0.1832
+scenarios.E_adaptive_expertise.sensitivity.Q>=0.95|E>=0.95,0.4772
+scenarios.E_adaptive_expertise.sensitivity.Q>=0.9|E>=0.9,0.3938
+scenarios.E_adaptive_expertise.sensitivity.Q>=0.9|E>=0.8,0.2244
+scenarios.E_adaptive_expertise.sensitivity.Q>=0.9|E>=0.95,0.5726
+scenarios.E_adaptive_expertise.sensitivity.Q>=1.0|E>=0.9,0.183
+scenarios.E_adaptive_expertise.sensitivity.Q>=1.0|E>=0.8,0.1002
+scenarios.E_adaptive_expertise.sensitivity.Q>=1.0|E>=0.95,0.2668
+scenarios.E_adaptive_expertise.value_ratio_to_A.p10,0.9773001739611171
+scenarios.E_adaptive_expertise.value_ratio_to_A.p50,1.077266555583745
+scenarios.E_adaptive_expertise.value_ratio_to_A.p90,1.189789558407641
+D_time_course.24.share,0.4582
+D_time_course.24.k,2291
+D_time_course.24.n,5000
+D_time_course.24.wilson95_mc[0],0.4444265793425819
+D_time_course.24.wilson95_mc[1],0.47203760289692
+D_time_course.48.share,0.4
+D_time_course.48.k,2000
+D_time_course.48.n,5000
+D_time_course.48.wilson95_mc[0],0.38650249118689867
+D_time_course.48.wilson95_mc[1],0.41365105484061765
+D_time_course.72.share,0.3602
+D_time_course.72.k,1801
+D_time_course.72.n,5000
+D_time_course.72.wilson95_mc[0],0.3470054677011296
+D_time_course.72.wilson95_mc[1],0.37360918964533807
+D_time_course.96.share,0.3492
+D_time_course.96.k,1746
+D_time_course.96.n,5000
+D_time_course.96.wilson95_mc[0],0.33610641099226135
+D_time_course.96.wilson95_mc[1],0.36252513641723305
+matched_mu0_D.delta_E_ratio.p10,-0.4284039028971334
+matched_mu0_D.delta_E_ratio.p50,-0.07974670099880365
+matched_mu0_D.delta_E_ratio.p90,-0.009028760247671167
+matched_mu0_D.delta_Q_ratio.p10,-0.013159712796352386
+matched_mu0_D.delta_Q_ratio.p50,-0.0013789385407872445
+matched_mu0_D.delta_Q_ratio.p90,-9.117223478646288e-05
+matched_mu0_D.share_E_ratio_lower_by_0.05,0.61
+matched_mu0_D.share_Q_ratio_lower_by_0.01,0.1348
+matched_mu0_D.among_E_lower_by_0.10.n,2191
+matched_mu0_D.among_E_lower_by_0.10.median_delta_Q_ratio,-0.005759039296388435
+matched_mu0_D.among_E_lower_by_0.10.share_delta_Q_ratio_above_-0.01,0.6923779096303058
+matched_mu0_D.note,Paired difference D minus D with mu = 0 on the same vectors: the within-model effect of expertise decay.
+variants.reliance_from_launch.B_strict.primary.acceptable_retained.share,0.0122
+variants.reliance_from_launch.B_strict.primary.acceptable_retained.k,61
+variants.reliance_from_launch.B_strict.primary.acceptable_retained.n,5000
+variants.reliance_from_launch.B_strict.primary.acceptable_retained.wilson95_mc[0],0.00950981475670272
+variants.reliance_from_launch.B_strict.primary.acceptable_retained.wilson95_mc[1],0.01563918276552101
+variants.reliance_from_launch.B_strict.primary.acceptable_declined (divergence).share,0.0268
+variants.reliance_from_launch.B_strict.primary.acceptable_declined (divergence).k,134
+variants.reliance_from_launch.B_strict.primary.acceptable_declined (divergence).n,5000
+variants.reliance_from_launch.B_strict.primary.acceptable_declined (divergence).wilson95_mc[0],0.022673776258692664
+variants.reliance_from_launch.B_strict.primary.acceptable_declined (divergence).wilson95_mc[1],0.03165280354351371
+variants.reliance_from_launch.B_strict.primary.unacceptable_retained.share,0.1944
+variants.reliance_from_launch.B_strict.primary.unacceptable_retained.k,972
+variants.reliance_from_launch.B_strict.primary.unacceptable_retained.n,5000
+variants.reliance_from_launch.B_strict.primary.unacceptable_retained.wilson95_mc[0],0.18366701975541047
+variants.reliance_from_launch.B_strict.primary.unacceptable_retained.wilson95_mc[1],0.20560221690467886
+variants.reliance_from_launch.B_strict.primary.unacceptable_declined.share,0.7666
+variants.reliance_from_launch.B_strict.primary.unacceptable_declined.k,3833
+variants.reliance_from_launch.B_strict.primary.unacceptable_declined.n,5000
+variants.reliance_from_launch.B_strict.primary.unacceptable_declined.wilson95_mc[0],0.7546732253146172
+variants.reliance_from_launch.B_strict.primary.unacceptable_declined.wilson95_mc[1],0.7781174209760248
+variants.reliance_from_launch.B_strict.E_ratio.p10,0.10253777698182144
+variants.reliance_from_launch.B_strict.E_ratio.p50,0.6750594126522902
+variants.reliance_from_launch.B_strict.E_ratio.p90,0.9509796716021734
+variants.reliance_from_launch.B_strict.spearman_Q_E,0.43165450721818027
+variants.reliance_from_launch.D_adaptive.primary.acceptable_retained.share,0.1014
+variants.reliance_from_launch.D_adaptive.primary.acceptable_retained.k,507
+variants.reliance_from_launch.D_adaptive.primary.acceptable_retained.n,5000
+variants.reliance_from_launch.D_adaptive.primary.acceptable_retained.wilson95_mc[0],0.0933365661198886
+variants.reliance_from_launch.D_adaptive.primary.acceptable_retained.wilson95_mc[1],0.11007546834579075
+variants.reliance_from_launch.D_adaptive.primary.acceptable_declined (divergence).share,0.5326
+variants.reliance_from_launch.D_adaptive.primary.acceptable_declined (divergence).k,2663
+variants.reliance_from_launch.D_adaptive.primary.acceptable_declined (divergence).n,5000
+variants.reliance_from_launch.D_adaptive.primary.acceptable_declined (divergence).wilson95_mc[0],0.5187504558065203
+variants.reliance_from_launch.D_adaptive.primary.acceptable_declined (divergence).wilson95_mc[1],0.5463994881885093
+variants.reliance_from_launch.D_adaptive.primary.unacceptable_retained.share,0.027
+variants.reliance_from_launch.D_adaptive.primary.unacceptable_retained.k,135
+variants.reliance_from_launch.D_adaptive.primary.unacceptable_retained.n,5000
+variants.reliance_from_launch.D_adaptive.primary.unacceptable_retained.wilson95_mc[0],0.022857483632465987
+variants.reliance_from_launch.D_adaptive.primary.unacceptable_retained.wilson95_mc[1],0.03186878907768535
+variants.reliance_from_launch.D_adaptive.primary.unacceptable_declined.share,0.339
+variants.reliance_from_launch.D_adaptive.primary.unacceptable_declined.k,1695
+variants.reliance_from_launch.D_adaptive.primary.unacceptable_declined.n,5000
+variants.reliance_from_launch.D_adaptive.primary.unacceptable_declined.wilson95_mc[0],0.3260069174862693
+variants.reliance_from_launch.D_adaptive.primary.unacceptable_declined.wilson95_mc[1],0.35224029161803183
+variants.reliance_from_launch.D_adaptive.E_ratio.p10,0.06259294347658426
+variants.reliance_from_launch.D_adaptive.E_ratio.p50,0.5521490957729582
+variants.reliance_from_launch.D_adaptive.E_ratio.p90,0.9215320770159177
+variants.reliance_from_launch.D_adaptive.spearman_Q_E,0.3508892067075682
+variants.reliance_from_launch.E_adaptive_expertise.primary.acceptable_retained.share,0.1064
+variants.reliance_from_launch.E_adaptive_expertise.primary.acceptable_retained.k,532
+variants.reliance_from_launch.E_adaptive_expertise.primary.acceptable_retained.n,5000
+variants.reliance_from_launch.E_adaptive_expertise.primary.acceptable_retained.wilson95_mc[0],0.09815312270704182
+variants.reliance_from_launch.E_adaptive_expertise.primary.acceptable_retained.wilson95_mc[1],0.11525123445726168
+variants.reliance_from_launch.E_adaptive_expertise.primary.acceptable_declined (divergence).share,0.5432
+variants.reliance_from_launch.E_adaptive_expertise.primary.acceptable_declined (divergence).k,2716
+variants.reliance_from_launch.E_adaptive_expertise.primary.acceptable_declined (divergence).n,5000
+variants.reliance_from_launch.E_adaptive_expertise.primary.acceptable_declined (divergence).wilson95_mc[0],0.5293646289558666
+variants.reliance_from_launch.E_adaptive_expertise.primary.acceptable_declined (divergence).wilson95_mc[1],0.5569690391602465
+variants.reliance_from_launch.E_adaptive_expertise.primary.unacceptable_retained.share,0.0296
+variants.reliance_from_launch.E_adaptive_expertise.primary.unacceptable_retained.k,148
+variants.reliance_from_launch.E_adaptive_expertise.primary.unacceptable_retained.n,5000
+variants.reliance_from_launch.E_adaptive_expertise.primary.unacceptable_retained.wilson95_mc[0],0.0252513016267787
+variants.reliance_from_launch.E_adaptive_expertise.primary.unacceptable_retained.wilson95_mc[1],0.034670978886657225
+variants.reliance_from_launch.E_adaptive_expertise.primary.unacceptable_declined.share,0.3208
+variants.reliance_from_launch.E_adaptive_expertise.primary.unacceptable_declined.k,1604
+variants.reliance_from_launch.E_adaptive_expertise.primary.unacceptable_declined.n,5000
+variants.reliance_from_launch.E_adaptive_expertise.primary.unacceptable_declined.wilson95_mc[0],0.30800321910555395
+variants.reliance_from_launch.E_adaptive_expertise.primary.unacceptable_declined.wilson95_mc[1],0.333871935375755
+variants.reliance_from_launch.E_adaptive_expertise.E_ratio.p10,0.09597240577035404
+variants.reliance_from_launch.E_adaptive_expertise.E_ratio.p50,0.587702695151934
+variants.reliance_from_launch.E_adaptive_expertise.E_ratio.p90,0.9274244352035774
+variants.reliance_from_launch.E_adaptive_expertise.spearman_Q_E,0.316212725064509
+variants.practice_activity.B_strict.primary.acceptable_retained.share,0.03
+variants.practice_activity.B_strict.primary.acceptable_retained.k,150
+variants.practice_activity.B_strict.primary.acceptable_retained.n,5000
+variants.practice_activity.B_strict.primary.acceptable_retained.wilson95_mc[0],0.025620458962522463
+variants.practice_activity.B_strict.primary.acceptable_retained.wilson95_mc[1],0.035101207366803396
+variants.practice_activity.B_strict.primary.acceptable_declined (divergence).share,0.0308
+variants.practice_activity.B_strict.primary.acceptable_declined (divergence).k,154
+variants.practice_activity.B_strict.primary.acceptable_declined (divergence).n,5000
+variants.practice_activity.B_strict.primary.acceptable_declined (divergence).wilson95_mc[0],0.02635943295806432
+variants.practice_activity.B_strict.primary.acceptable_declined (divergence).wilson95_mc[1],0.035961005003041405
+variants.practice_activity.B_strict.primary.unacceptable_retained.share,0.4776
+variants.practice_activity.B_strict.primary.unacceptable_retained.k,2388
+variants.practice_activity.B_strict.primary.unacceptable_retained.n,5000
+variants.practice_activity.B_strict.primary.unacceptable_retained.wilson95_mc[0],0.46377712440008945
+variants.practice_activity.B_strict.primary.unacceptable_retained.wilson95_mc[1],0.4914572699100743
+variants.practice_activity.B_strict.primary.unacceptable_declined.share,0.4616
+variants.practice_activity.B_strict.primary.unacceptable_declined.k,2308
+variants.practice_activity.B_strict.primary.unacceptable_declined.n,5000
+variants.practice_activity.B_strict.primary.unacceptable_declined.wilson95_mc[0],0.44781639503565035
+variants.practice_activity.B_strict.primary.unacceptable_declined.wilson95_mc[1],0.475442566638916
+variants.practice_activity.B_strict.E_ratio.p10,0.5377553912676167
+variants.practice_activity.B_strict.E_ratio.p50,0.9023166210932595
+variants.practice_activity.B_strict.E_ratio.p90,0.9803728513082441
+variants.practice_activity.B_strict.spearman_Q_E,0.23887049045081957
+variants.practice_activity.D_adaptive.primary.acceptable_retained.share,0.363
+variants.practice_activity.D_adaptive.primary.acceptable_retained.k,1815
+variants.practice_activity.D_adaptive.primary.acceptable_retained.n,5000
+variants.practice_activity.D_adaptive.primary.acceptable_retained.wilson95_mc[0],0.3497809878687432
+variants.practice_activity.D_adaptive.primary.acceptable_retained.wilson95_mc[1],0.376429370188954
+variants.practice_activity.D_adaptive.primary.acceptable_declined (divergence).share,0.4284
+variants.practice_activity.D_adaptive.primary.acceptable_declined (divergence).k,2142
+variants.practice_activity.D_adaptive.primary.acceptable_declined (divergence).n,5000
+variants.practice_activity.D_adaptive.primary.acceptable_declined (divergence).wilson95_mc[0],0.4147436697063283
+variants.practice_activity.D_adaptive.primary.acceptable_declined (divergence).wilson95_mc[1],0.44216626924937336
+variants.practice_activity.D_adaptive.primary.unacceptable_retained.share,0.0694
+variants.practice_activity.D_adaptive.primary.unacceptable_retained.k,347
+variants.practice_activity.D_adaptive.primary.unacceptable_retained.n,5000
+variants.practice_activity.D_adaptive.primary.unacceptable_retained.wilson95_mc[0],0.06268132272108842
+variants.practice_activity.D_adaptive.primary.unacceptable_retained.wilson95_mc[1],0.07677984647339609
+variants.practice_activity.D_adaptive.primary.unacceptable_declined.share,0.1392
+variants.practice_activity.D_adaptive.primary.unacceptable_declined.k,696
+variants.practice_activity.D_adaptive.primary.unacceptable_declined.n,5000
+variants.practice_activity.D_adaptive.primary.unacceptable_declined.wilson95_mc[0],0.12988175175199956
+variants.practice_activity.D_adaptive.primary.unacceptable_declined.wilson95_mc[1],0.14907224231527866
+variants.practice_activity.D_adaptive.E_ratio.p10,0.4498912884588107
+variants.practice_activity.D_adaptive.E_ratio.p50,0.8743722068421675
+variants.practice_activity.D_adaptive.E_ratio.p90,0.9784381129115797
+variants.practice_activity.D_adaptive.spearman_Q_E,0.0924142730405709
+variants.practice_activity.E_adaptive_expertise.primary.acceptable_retained.share,0.3798
+variants.practice_activity.E_adaptive_expertise.primary.acceptable_retained.k,1899
+variants.practice_activity.E_adaptive_expertise.primary.acceptable_retained.n,5000
+variants.practice_activity.E_adaptive_expertise.primary.acceptable_retained.wilson95_mc[0],0.36644427556798304
+variants.practice_activity.E_adaptive_expertise.primary.acceptable_retained.wilson95_mc[1],0.3933402867570915
+variants.practice_activity.E_adaptive_expertise.primary.acceptable_declined (divergence).share,0.415
+variants.practice_activity.E_adaptive_expertise.primary.acceptable_declined (divergence).k,2075
+variants.practice_activity.E_adaptive_expertise.primary.acceptable_declined (divergence).n,5000
+variants.practice_activity.E_adaptive_expertise.primary.acceptable_declined (divergence).wilson95_mc[0],0.4014127868590075
+variants.practice_activity.E_adaptive_expertise.primary.acceptable_declined (divergence).wilson95_mc[1],0.4287177272643813
+variants.practice_activity.E_adaptive_expertise.primary.unacceptable_retained.share,0.0738
+variants.practice_activity.E_adaptive_expertise.primary.unacceptable_retained.k,369
+variants.practice_activity.E_adaptive_expertise.primary.unacceptable_retained.n,5000
+variants.practice_activity.E_adaptive_expertise.primary.unacceptable_retained.wilson95_mc[0],0.06687571348514629
+variants.practice_activity.E_adaptive_expertise.primary.unacceptable_retained.wilson95_mc[1],0.0813786996841275
+variants.practice_activity.E_adaptive_expertise.primary.unacceptable_declined.share,0.1314
+variants.practice_activity.E_adaptive_expertise.primary.unacceptable_declined.k,657
+variants.practice_activity.E_adaptive_expertise.primary.unacceptable_declined.n,5000
+variants.practice_activity.E_adaptive_expertise.primary.unacceptable_declined.wilson95_mc[0],0.12231793204919977
+variants.practice_activity.E_adaptive_expertise.primary.unacceptable_declined.wilson95_mc[1],0.14104803860822468
+variants.practice_activity.E_adaptive_expertise.E_ratio.p10,0.4999624424956224
+variants.practice_activity.E_adaptive_expertise.E_ratio.p50,0.8841301149839239
+variants.practice_activity.E_adaptive_expertise.E_ratio.p90,0.9784472086962293
+variants.practice_activity.E_adaptive_expertise.spearman_Q_E,0.07712945386917815

@@ -1,0 +1,107 @@
+{
+  "n": 5000,
+  "status": "exploratory, not pre-declared",
+  "beta_E": {
+    "sampled": {
+      "divergence_share": 0.3492,
+      "cross_run_rho": 0.0286827900433116,
+      "median_E_ratio": 0.9145401820039083,
+      "median_paired_shock_reduction_positive_excess_only": 0.007612951469470623,
+      "n_positive_excess": 4999
+    },
+    "0": {
+      "divergence_share": 0.3586,
+      "cross_run_rho": -0.0050167110806684425,
+      "median_E_ratio": 0.9139562580406666,
+      "median_paired_shock_reduction_positive_excess_only": 0.0007019419319351035,
+      "n_positive_excess": 4999
+    },
+    "0.5": {
+      "divergence_share": 0.3496,
+      "cross_run_rho": 0.030531110757244424,
+      "median_E_ratio": 0.9144350369049377,
+      "median_paired_shock_reduction_positive_excess_only": 0.00872116067650389,
+      "n_positive_excess": 4999
+    },
+    "1": {
+      "divergence_share": 0.342,
+      "cross_run_rho": 0.052235330857413234,
+      "median_E_ratio": 0.9146508286442796,
+      "median_paired_shock_reduction_positive_excess_only": 0.016026588927573186,
+      "n_positive_excess": 4999
+    },
+    "2": {
+      "divergence_share": 0.3318,
+      "cross_run_rho": 0.07744108831364353,
+      "median_E_ratio": 0.9153760658878616,
+      "median_paired_shock_reduction_positive_excess_only": 0.029033522747439554,
+      "n_positive_excess": 4999
+    }
+  },
+  "capacity": {
+    "1": {
+      "shortfall_fraction_no_reserve": 1.5740957636699977,
+      "shortfall_fraction_reserve": 1.645617417564738,
+      "practice_share": 0.038480617255291436,
+      "delta_E_ratio": 0.00709102374948401,
+      "delta_net": -0.00032530500998489975,
+      "delta_high_risk_exposure": -0.00017761438216007223,
+      "share_shortfall_below_1pct": 0.0094,
+      "share_net_lower": 0.557
+    },
+    "2": {
+      "shortfall_fraction_no_reserve": 0.7858535016683066,
+      "shortfall_fraction_reserve": 0.8217492444860711,
+      "practice_share": 0.056278259315598086,
+      "delta_E_ratio": 0.022929783466089287,
+      "delta_net": 0.0005568093408636898,
+      "delta_high_risk_exposure": -0.0003522140891460959,
+      "share_shortfall_below_1pct": 0.0908,
+      "share_net_lower": 0.4488
+    },
+    "4": {
+      "shortfall_fraction_no_reserve": 0.2087131652462791,
+      "shortfall_fraction_reserve": 0.2863201158924737,
+      "practice_share": 0.07958054179227536,
+      "delta_E_ratio": 0.03837630199827828,
+      "delta_net": 0.0017685887893167385,
+      "delta_high_risk_exposure": -0.00031153963984804304,
+      "share_shortfall_below_1pct": 0.3342,
+      "share_net_lower": 0.3342
+    },
+    "8": {
+      "shortfall_fraction_no_reserve": 0.0,
+      "shortfall_fraction_reserve": 0.0,
+      "practice_share": 0.09999999999999895,
+      "delta_E_ratio": 0.045872750900291734,
+      "delta_net": 0.0032637911614001314,
+      "delta_high_risk_exposure": -0.00024329990709148243,
+      "share_shortfall_below_1pct": 0.7006,
+      "share_net_lower": 0.155
+    },
+    "16": {
+      "shortfall_fraction_no_reserve": 0.0,
+      "shortfall_fraction_reserve": 0.0,
+      "practice_share": 0.09999999999999992,
+      "delta_E_ratio": 0.04863568465198642,
+      "delta_net": 0.004220072386903029,
+      "delta_high_risk_exposure": -0.0002589669531095828,
+      "share_shortfall_below_1pct": 0.94,
+      "share_net_lower": 0.0308
+    }
+  },
+  "within_run": {
+    "1": {
+      "n_defined": 5000,
+      "p10": -0.4966074335322843,
+      "median": 0.10354042322300597,
+      "p90": 0.8902116115029842
+    },
+    "24": {
+      "n_defined": 5000,
+      "p10": -0.9970689867950142,
+      "median": -0.48721152659508826,
+      "p90": 0.9819788967049242
+    }
+  }
+}

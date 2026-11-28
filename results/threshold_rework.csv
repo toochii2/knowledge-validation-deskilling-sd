@@ -1,0 +1,103 @@
+quantity,value
+rework_0.0.D_median_net,0.43171575074001145
+rework_0.0.D_median_wait,1.3928892413956495
+rework_0.0.D_threshold_+0.25.share_beats_D,0.997
+rework_0.0.D_threshold_+0.25.median_net,0.4477129845786046
+rework_0.0.D_threshold_+0.25.median_errH,0.01161622269739187
+rework_0.0.D_threshold_+0.25.median_wait,1.3322894515015076
+rework_0.0.D_threshold_+0.5.share_beats_D,0.997
+rework_0.0.D_threshold_+0.5.median_net,0.4641622626558508
+rework_0.0.D_threshold_+0.5.median_errH,0.010813198160825491
+rework_0.0.D_threshold_+0.5.median_wait,1.2865127529405944
+rework_0.0.D_threshold_+1.0.share_beats_D,0.998
+rework_0.0.D_threshold_+1.0.median_net,0.495051444073205
+rework_0.0.D_threshold_+1.0.median_errH,0.009300520242896012
+rework_0.0.D_threshold_+1.0.median_wait,1.1505893400541258
+"rework_0.0.searched: deep, no provenance, fb+upd, threshold 0.5.share_beats_D",0.936
+"rework_0.0.searched: deep, no provenance, fb+upd, threshold 0.5.median_net",0.46907676723366765
+"rework_0.0.searched: deep, no provenance, fb+upd, threshold 0.5.median_errH",0.009574532439033216
+"rework_0.0.searched: deep, no provenance, fb+upd, threshold 0.5.median_wait",1.5452656178122073
+"rework_0.0.searched: routed, no provenance, fb+upd, threshold 0.5.share_beats_D",0.995
+"rework_0.0.searched: routed, no provenance, fb+upd, threshold 0.5.median_net",0.4679868868379959
+"rework_0.0.searched: routed, no provenance, fb+upd, threshold 0.5.median_errH",0.01087719166539083
+"rework_0.0.searched: routed, no provenance, fb+upd, threshold 0.5.median_wait",1.1635806760153113
+rework_0.0.reduced adaptive (threshold 0).share_beats_D,0.641
+rework_0.0.reduced adaptive (threshold 0).median_net,0.4411471205674731
+rework_0.0.reduced adaptive (threshold 0).median_errH,0.011107414286303036
+rework_0.0.reduced adaptive (threshold 0).median_wait,1.6576034647383264
+rework_0.0.B_strict.share_beats_D,0.138
+rework_0.0.B_strict.median_net,0.40274580488522416
+rework_0.0.B_strict.median_errH,0.012536528142283378
+rework_0.0.B_strict.median_wait,0.9067649466801085
+rework_0.0.B_strict_threshold_+0.5.share_beats_D,0.517
+rework_0.0.B_strict_threshold_+0.5.median_net,0.4364330576756585
+rework_0.0.B_strict_threshold_+0.5.median_errH,0.010320672665638726
+rework_0.0.B_strict_threshold_+0.5.median_wait,0.8751327519441366
+rework_0.5.D_median_net,0.4240216172990472
+rework_0.5.D_median_wait,1.5637932929391192
+rework_0.5.D_threshold_+0.25.share_beats_D,0.999
+rework_0.5.D_threshold_+0.25.median_net,0.4374410906772741
+rework_0.5.D_threshold_+0.25.median_errH,0.01157785427927615
+rework_0.5.D_threshold_+0.25.median_wait,1.5458952577830174
+rework_0.5.D_threshold_+0.5.share_beats_D,0.999
+rework_0.5.D_threshold_+0.5.median_net,0.4520571132580061
+rework_0.5.D_threshold_+0.5.median_errH,0.010716491737472427
+rework_0.5.D_threshold_+0.5.median_wait,1.5377376702468992
+rework_0.5.D_threshold_+1.0.share_beats_D,0.999
+rework_0.5.D_threshold_+1.0.median_net,0.47983458286424274
+rework_0.5.D_threshold_+1.0.median_errH,0.00894555898737776
+rework_0.5.D_threshold_+1.0.median_wait,1.5168555279909361
+"rework_0.5.searched: deep, no provenance, fb+upd, threshold 0.5.share_beats_D",0.891
+"rework_0.5.searched: deep, no provenance, fb+upd, threshold 0.5.median_net",0.45744689523343485
+"rework_0.5.searched: deep, no provenance, fb+upd, threshold 0.5.median_errH",0.0095095704101631
+"rework_0.5.searched: deep, no provenance, fb+upd, threshold 0.5.median_wait",1.8613097351963694
+"rework_0.5.searched: routed, no provenance, fb+upd, threshold 0.5.share_beats_D",0.991
+"rework_0.5.searched: routed, no provenance, fb+upd, threshold 0.5.median_net",0.4551502185207828
+"rework_0.5.searched: routed, no provenance, fb+upd, threshold 0.5.median_errH",0.010568566085359332
+"rework_0.5.searched: routed, no provenance, fb+upd, threshold 0.5.median_wait",1.474098135958714
+rework_0.5.reduced adaptive (threshold 0).share_beats_D,0.638
+rework_0.5.reduced adaptive (threshold 0).median_net,0.43431054867580265
+rework_0.5.reduced adaptive (threshold 0).median_errH,0.011126814506792737
+rework_0.5.reduced adaptive (threshold 0).median_wait,1.8382235553996598
+rework_0.5.B_strict.share_beats_D,0.118
+rework_0.5.B_strict.median_net,0.3949941758958324
+rework_0.5.B_strict.median_errH,0.012346299451717689
+rework_0.5.B_strict.median_wait,1.0838638745681877
+rework_0.5.B_strict_threshold_+0.5.share_beats_D,0.454
+rework_0.5.B_strict_threshold_+0.5.median_net,0.4227181152157161
+rework_0.5.B_strict_threshold_+0.5.median_errH,0.009848095547855411
+rework_0.5.B_strict_threshold_+0.5.median_wait,1.150463143774049
+rework_1.0.D_median_net,0.416602140236095
+rework_1.0.D_median_wait,1.752283570042593
+rework_1.0.D_threshold_+0.25.share_beats_D,0.991
+rework_1.0.D_threshold_+0.25.median_net,0.42864916916083995
+rework_1.0.D_threshold_+0.25.median_errH,0.011632824385407949
+rework_1.0.D_threshold_+0.25.median_wait,1.7930286328132745
+rework_1.0.D_threshold_+0.5.share_beats_D,0.986
+rework_1.0.D_threshold_+0.5.median_net,0.4353021574324196
+rework_1.0.D_threshold_+0.5.median_errH,0.010712246942414284
+rework_1.0.D_threshold_+0.5.median_wait,1.8591305707097203
+rework_1.0.D_threshold_+1.0.share_beats_D,0.963
+rework_1.0.D_threshold_+1.0.median_net,0.45366208261152385
+rework_1.0.D_threshold_+1.0.median_errH,0.008968251048986842
+rework_1.0.D_threshold_+1.0.median_wait,2.0826537038930173
+"rework_1.0.searched: deep, no provenance, fb+upd, threshold 0.5.share_beats_D",0.8
+"rework_1.0.searched: deep, no provenance, fb+upd, threshold 0.5.median_net",0.44011229111845906
+"rework_1.0.searched: deep, no provenance, fb+upd, threshold 0.5.median_errH",0.009580237219952176
+"rework_1.0.searched: deep, no provenance, fb+upd, threshold 0.5.median_wait",2.318607858407746
+"rework_1.0.searched: routed, no provenance, fb+upd, threshold 0.5.share_beats_D",0.85
+"rework_1.0.searched: routed, no provenance, fb+upd, threshold 0.5.median_net",0.4322397751378547
+"rework_1.0.searched: routed, no provenance, fb+upd, threshold 0.5.median_errH",0.010622059255647938
+"rework_1.0.searched: routed, no provenance, fb+upd, threshold 0.5.median_wait",1.9061884935117228
+rework_1.0.reduced adaptive (threshold 0).share_beats_D,0.616
+rework_1.0.reduced adaptive (threshold 0).median_net,0.42509292099916696
+rework_1.0.reduced adaptive (threshold 0).median_errH,0.011109120753677353
+rework_1.0.reduced adaptive (threshold 0).median_wait,2.069974693957528
+rework_1.0.B_strict.share_beats_D,0.113
+rework_1.0.B_strict.median_net,0.3829419984278585
+rework_1.0.B_strict.median_errH,0.012260103205630651
+rework_1.0.B_strict.median_wait,1.3041052814957645
+rework_1.0.B_strict_threshold_+0.5.share_beats_D,0.349
+rework_1.0.B_strict_threshold_+0.5.median_net,0.4031197214772638
+rework_1.0.B_strict_threshold_+0.5.median_errH,0.009715548076547332
+rework_1.0.B_strict_threshold_+0.5.median_wait,1.5563986995233452

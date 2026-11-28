@@ -1,0 +1,140 @@
+quantity,value
+n_vectors,1000
+base.D_median_E_ratio,0.9064803644982992
+base.D_divergence_share,0.361
+knockouts.Expertise erosion (L20).winner_changed_share,0.036
+knockouts.Expertise erosion (L20).reproduces_stored,True
+knockouts.Expertise erosion (L20).D_median_net_change,0.009167339265431451
+knockouts.Expertise erosion (L20).D_median_E_ratio_change,0.08943223356041974
+knockouts.Expertise erosion (L20).D_E_ratio_paired_change.p10,0.009001718370654
+knockouts.Expertise erosion (L20).D_E_ratio_paired_change.p50,0.08396060425755852
+knockouts.Expertise erosion (L20).D_E_ratio_paired_change.p90,0.3812756362585731
+knockouts.Expertise erosion (L20).share_E_ratio_changed_by_0.02,0.808
+knockouts.Expertise erosion (L20).D_divergence_share_change,-0.357
+knockouts.Complacency via validator reliance (L40).winner_changed_share,0.037
+knockouts.Complacency via validator reliance (L40).reproduces_stored,True
+knockouts.Complacency via validator reliance (L40).D_median_net_change,0.01169987058618982
+knockouts.Complacency via validator reliance (L40).D_median_E_ratio_change,-0.005411879005399078
+knockouts.Complacency via validator reliance (L40).D_E_ratio_paired_change.p10,-0.0357066275082244
+knockouts.Complacency via validator reliance (L40).D_E_ratio_paired_change.p50,-0.002165885194803374
+knockouts.Complacency via validator reliance (L40).D_E_ratio_paired_change.p90,-5.465870557310734e-05
+knockouts.Complacency via validator reliance (L40).share_E_ratio_changed_by_0.02,0.164
+knockouts.Complacency via validator reliance (L40).D_divergence_share_change,0.038000000000000034
+knockouts.Low-prevalence vigilance (L12).winner_changed_share,0.017
+knockouts.Low-prevalence vigilance (L12).reproduces_stored,True
+knockouts.Low-prevalence vigilance (L12).D_median_net_change,0.004071279570258046
+knockouts.Low-prevalence vigilance (L12).D_median_E_ratio_change,-0.0027377834246119503
+knockouts.Low-prevalence vigilance (L12).D_E_ratio_paired_change.p10,-0.007938304753523324
+knockouts.Low-prevalence vigilance (L12).D_E_ratio_paired_change.p50,-0.0012743283023747276
+knockouts.Low-prevalence vigilance (L12).D_E_ratio_paired_change.p90,-9.826498154795746e-05
+knockouts.Low-prevalence vigilance (L12).share_E_ratio_changed_by_0.02,0.015
+knockouts.Low-prevalence vigilance (L12).D_divergence_share_change,0.007000000000000006
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).winner_changed_share",0.039
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).reproduces_stored",True
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).D_median_net_change",0.011760533070583112
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).D_median_E_ratio_change",0.0001955569706144633
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).D_E_ratio_paired_change.p10",-0.005375008698166239
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).D_E_ratio_paired_change.p50",0.0
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).D_E_ratio_paired_change.p90",0.006208244527141083
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).share_E_ratio_changed_by_0.02",0.044
+"knockouts.Firefighting: corner cutting under pressure (L06, L08).D_divergence_share_change",0.030000000000000027
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).winner_changed_share",0.092
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).reproduces_stored",True
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).D_median_net_change",0.04165614760862979
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).D_median_E_ratio_change",-0.05299283169281643
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).D_E_ratio_paired_change.p10",-0.23950916960693716
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).D_E_ratio_paired_change.p50",-0.03633838818606627
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).D_E_ratio_paired_change.p90",-0.0021764398320385557
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).share_E_ratio_changed_by_0.02",0.625
+"knockouts.Rework drag: triage and fixes cost no hours (L29, L30).D_divergence_share_change",0.18800000000000006
+knockouts.Trust and reuse: trust frozen (L18).winner_changed_share,0.098
+knockouts.Trust and reuse: trust frozen (L18).reproduces_stored,True
+knockouts.Trust and reuse: trust frozen (L18).D_median_net_change,0.00639921267926008
+knockouts.Trust and reuse: trust frozen (L18).D_median_E_ratio_change,0.008578865640012867
+knockouts.Trust and reuse: trust frozen (L18).D_E_ratio_paired_change.p10,-0.04480348391141389
+knockouts.Trust and reuse: trust frozen (L18).D_E_ratio_paired_change.p50,0.0009012748993252884
+knockouts.Trust and reuse: trust frozen (L18).D_E_ratio_paired_change.p90,0.06315423963657962
+knockouts.Trust and reuse: trust frozen (L18).share_E_ratio_changed_by_0.02,0.472
+knockouts.Trust and reuse: trust frozen (L18).D_divergence_share_change,-0.025999999999999968
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).winner_changed_share,0.581
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).reproduces_stored,True
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).D_median_net_change,-0.10948103627087358
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).D_median_E_ratio_change,-0.109650657049435
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).D_E_ratio_paired_change.p10,-0.5329963661475485
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).D_E_ratio_paired_change.p50,-0.05646300031809515
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).D_E_ratio_paired_change.p90,0.003848556317782737
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).share_E_ratio_changed_by_0.02,0.666
+knockouts.Validation bottleneck: waits do not reduce usefulness (L38).D_divergence_share_change,-0.286
+knockouts.Error correction by user flags (L27).winner_changed_share,0.221
+knockouts.Error correction by user flags (L27).reproduces_stored,True
+knockouts.Error correction by user flags (L27).D_median_net_change,-0.04213081108473171
+knockouts.Error correction by user flags (L27).D_median_E_ratio_change,-0.033179333157417834
+knockouts.Error correction by user flags (L27).D_E_ratio_paired_change.p10,-0.17395512023634366
+knockouts.Error correction by user flags (L27).D_E_ratio_paired_change.p50,-0.021807301159844195
+knockouts.Error correction by user flags (L27).D_E_ratio_paired_change.p90,0.00022065140614912243
+knockouts.Error correction by user flags (L27).share_E_ratio_changed_by_0.02,0.573
+knockouts.Error correction by user flags (L27).D_divergence_share_change,-0.025999999999999968
+knockouts.Synthetic contamination via retrieval (L36).winner_changed_share,0.177
+knockouts.Synthetic contamination via retrieval (L36).reproduces_stored,True
+knockouts.Synthetic contamination via retrieval (L36).D_median_net_change,0.031979875541604974
+knockouts.Synthetic contamination via retrieval (L36).D_median_E_ratio_change,-0.019503397565730718
+knockouts.Synthetic contamination via retrieval (L36).D_E_ratio_paired_change.p10,-0.09226189681086829
+knockouts.Synthetic contamination via retrieval (L36).D_E_ratio_paired_change.p50,-0.010905014535389557
+knockouts.Synthetic contamination via retrieval (L36).D_E_ratio_paired_change.p90,-0.0005483236300070636
+knockouts.Synthetic contamination via retrieval (L36).share_E_ratio_changed_by_0.02,0.38
+knockouts.Synthetic contamination via retrieval (L36).D_divergence_share_change,0.118
+knockouts.Human displacement (L35).winner_changed_share,0.019
+knockouts.Human displacement (L35).reproduces_stored,True
+knockouts.Human displacement (L35).D_median_net_change,0.005486703735681997
+knockouts.Human displacement (L35).D_median_E_ratio_change,0.001962831912235008
+knockouts.Human displacement (L35).D_E_ratio_paired_change.p10,-0.0011843021727593328
+knockouts.Human displacement (L35).D_E_ratio_paired_change.p50,0.0008832631242596256
+knockouts.Human displacement (L35).D_E_ratio_paired_change.p90,0.007502899631758098
+knockouts.Human displacement (L35).share_E_ratio_changed_by_0.02,0.026
+knockouts.Human displacement (L35).D_divergence_share_change,0.0040000000000000036
+knockouts.Use-driven reliance (N03).winner_changed_share,0.013
+knockouts.Use-driven reliance (N03).reproduces_stored,True
+knockouts.Use-driven reliance (N03).D_median_net_change,0.004251489455179058
+knockouts.Use-driven reliance (N03).D_median_E_ratio_change,0.015407205496542065
+knockouts.Use-driven reliance (N03).D_E_ratio_paired_change.p10,0.0002847685345433893
+knockouts.Use-driven reliance (N03).D_E_ratio_paired_change.p50,0.006323964001431814
+knockouts.Use-driven reliance (N03).D_E_ratio_paired_change.p90,0.057589248079014534
+knockouts.Use-driven reliance (N03).share_E_ratio_changed_by_0.02,0.279
+knockouts.Use-driven reliance (N03).D_divergence_share_change,-0.035999999999999976
+knockouts.Obsolescence (L31).winner_changed_share,0.433
+knockouts.Obsolescence (L31).reproduces_stored,True
+knockouts.Obsolescence (L31).D_median_net_change,0.07712895111649454
+knockouts.Obsolescence (L31).D_median_E_ratio_change,-0.17530217055635056
+knockouts.Obsolescence (L31).D_E_ratio_paired_change.p10,-0.40761077346458735
+knockouts.Obsolescence (L31).D_E_ratio_paired_change.p50,-0.13765619813067093
+knockouts.Obsolescence (L31).D_E_ratio_paired_change.p90,-0.02767342897855357
+knockouts.Obsolescence (L31).share_E_ratio_changed_by_0.02,0.943
+knockouts.Obsolescence (L31).D_divergence_share_change,-0.173
+knockouts.Deskilled detection (L21).winner_changed_share,0.024
+knockouts.Deskilled detection (L21).reproduces_stored,True
+knockouts.Deskilled detection (L21).D_median_net_change,0.0034922949731064357
+knockouts.Deskilled detection (L21).D_median_E_ratio_change,-0.0005170428117510228
+knockouts.Deskilled detection (L21).D_E_ratio_paired_change.p10,-0.005976727028857082
+knockouts.Deskilled detection (L21).D_E_ratio_paired_change.p50,-0.00011225831520661478
+knockouts.Deskilled detection (L21).D_E_ratio_paired_change.p90,7.185767932904642e-08
+knockouts.Deskilled detection (L21).share_E_ratio_changed_by_0.02,0.026
+knockouts.Deskilled detection (L21).D_divergence_share_change,0.017000000000000015
+knockouts.Deskilled updating (L24).winner_changed_share,0.011
+knockouts.Deskilled updating (L24).reproduces_stored,True
+knockouts.Deskilled updating (L24).D_median_net_change,0.003671402437477711
+knockouts.Deskilled updating (L24).D_median_E_ratio_change,-0.0004542667215340357
+knockouts.Deskilled updating (L24).D_E_ratio_paired_change.p10,-0.004519899980604435
+knockouts.Deskilled updating (L24).D_E_ratio_paired_change.p50,-0.00016186127872763745
+knockouts.Deskilled updating (L24).D_E_ratio_paired_change.p90,-1.5892793357785699e-06
+knockouts.Deskilled updating (L24).share_E_ratio_changed_by_0.02,0.022
+knockouts.Deskilled updating (L24).D_divergence_share_change,0.010000000000000009
+knockouts.Deskilled routing (L23).winner_changed_share,0.004
+knockouts.Deskilled routing (L23).reproduces_stored,True
+knockouts.Deskilled routing (L23).D_median_net_change,0.0011014984625957736
+knockouts.Deskilled routing (L23).D_median_E_ratio_change,-0.00022889664997138848
+knockouts.Deskilled routing (L23).D_E_ratio_paired_change.p10,-0.0041349956040495515
+knockouts.Deskilled routing (L23).D_E_ratio_paired_change.p50,-6.63464882619258e-05
+knockouts.Deskilled routing (L23).D_E_ratio_paired_change.p90,-5.5978612256701676e-08
+knockouts.Deskilled routing (L23).share_E_ratio_changed_by_0.02,0.032
+knockouts.Deskilled routing (L23).D_divergence_share_change,-0.0030000000000000027
+all_winner_changes_reproduce,True

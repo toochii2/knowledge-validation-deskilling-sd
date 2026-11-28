@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this model or data, please cite it as below."
+title: "Knowledge validation and deskilling under generative AI: simulation model and evidence records"
+authors:
+  - family-names: Alsayegh
+    given-names: Ali
+    orcid: "https://orcid.org/0000-0001-7083-3639"
+    affiliation: "Department of Design, Manufacturing and Engineering Management, University of Strathclyde"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT
+type: software
+keywords:
+  - system dynamics
+  - knowledge management
+  - generative AI
+  - deskilling
+  - human oversight
